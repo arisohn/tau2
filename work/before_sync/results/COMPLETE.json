@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "rl": 1982,
+    "sft": 33531
+  },
+  "decisions_sha256": "c835f931e73d1269b2a8c00d1376774bc1ae58044b62db2c67f7e7217b0bfdf1",
+  "evidence_sha256": "4865243bd757f0805bbe385f3d908d24d4cf28c8fb594e14baea28ef924bd3eb",
+  "files": {
+    "audit.csv": "2bdd8945c0d25bb963f12a513e8025161e3f12acb4366ae788899a3969762376",
+    "codes.csv": "4473ee3da5d9f79ed0f32522234a70032794d2eed58b70409fce3fc5f607b39f",
+    "rl_validation.csv": "00f9d53e3068b7474a1be85ed9ae8df8a15f1cef932574186337d364010a4b8a",
+    "summary.json": "1467d44709da6ee5ce8645ff8d6ec00a9c8b8456057cdc555c94d3a520462326",
+    "use.csv": "478c878b5e52bb0bf301291b1818e5e7c89d7c12c835b36e9c471fe42acae44e"
+  },
+  "revision": "86971dc03da6e7c1a7933295e05b84aab8215386",
+  "rows": 35513,
+  "simulated": 1344,
+  "simulation_manifest_sha256": "2d01aae259f9821389d69014bd65eccd3776a689969ca5a9ccd1430906b7f3a7",
+  "simulation_pending": 0,
+  "static_version": "61d68669d53917a109590529e9029c635b68784b8c6367f69037ea135d79c48e",
+  "status": "COMPLETE",
+  "uninspected": 0
+}

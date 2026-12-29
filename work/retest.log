@@ -1,0 +1,20 @@
+saved 2059
+saved 4118
+saved 6177
+saved 8236
+saved 10295
+saved 12354
+saved 14342
+saved 16401
+saved 18460
+saved 20519
+saved 22578
+saved 24637
+saved 26625
+saved 28684
+saved 30743
+saved 32802
+saved 34861
+new 35513 saved {'rl': 1982, 'sft': 33531} pending 0
+new 0 saved {'rl': 1982, 'sft': 33531} pending 0
+2-worker 71 rows/batch equals 4-worker 32 rows/batch with resume at 137. Frozen rows compared 35513

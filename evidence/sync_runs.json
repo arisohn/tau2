@@ -1,0 +1,17 @@
+{
+  "commit": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+  "control_count": 118,
+  "files": {
+    "pre_sync.csv": "205409dd57100018cd150ece01af6e78657c7070d5964159161c44789ca020a7",
+    "pre_sync.json": "1c6b53eaff5356b32a1a57adb4caee4b83d2d86f982e2a9eec0b746e171725cb",
+    "rl_runs.jsonl": "01b3d4bdfb143e7d683a1925ce162379da160f1ba32147c9bb514001844817a6",
+    "sync_installed.json": "812c02c3a1e3c0a3e442dec5f4dfc8405dd451b3a4032486d3e9a8055c834cfc",
+    "sync_runs.jsonl": "75dd6537f7bb9bc6d817ad9ef8adab2bf7200c1c5d07f1c48ae0ec7962c6ac9f",
+    "telecom_sync.patch": "93136c9e54cf14de33207bcdb6a0e04c21b733083a44e637a285012e2f0d62ff"
+  },
+  "original": "ee93098f381cb4036bb344da780e5e80f2b0520d0868a5eea7bf420985ca6fb3",
+  "patched": "d06c7f09d94a0a1179c648f0f9edd668efaa3f0be337fef2db9aff665d728c0a",
+  "pending": 0,
+  "target_count": 136,
+  "version": "24aa3455205a0b74158a38b6b8656bb2f32337a887868dc7ca455a12c7257526"
+}

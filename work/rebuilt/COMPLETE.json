@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "rl": 1982,
+    "sft": 33531
+  },
+  "decisions_sha256": "c835f931e73d1269b2a8c00d1376774bc1ae58044b62db2c67f7e7217b0bfdf1",
+  "evidence_sha256": "4865243bd757f0805bbe385f3d908d24d4cf28c8fb594e14baea28ef924bd3eb",
+  "files": {
+    "audit.csv": "ed174f6bc6f8bbce4d19d8e1ef0f00f703e9e453a08b5672e8d3ce8cc169d98a",
+    "codes.csv": "fee15351824ee50a70090ca675ac1642d5759fdd4667084d1c886a6d8112ad9a",
+    "summary.json": "c33a9e6393f59e0cfb35c27dc1683923dc1d5a43b6ba8e42031571103e00a7cf",
+    "use.csv": "5a88a73b4e0cbf2ab388e2f26c98771be7e932e15da3d5cf062c3fc099586306"
+  },
+  "revision": "86971dc03da6e7c1a7933295e05b84aab8215386",
+  "rows": 35513,
+  "static_version": "61d68669d53917a109590529e9029c635b68784b8c6367f69037ea135d79c48e",
+  "status": "COMPLETE",
+  "uninspected": 0
+}

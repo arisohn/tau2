@@ -1,0 +1,111 @@
+[
+  {
+    "basis": [
+      "DB",
+      "COMMUNICATE"
+    ],
+    "db_path": "tau2_rl_database/tau2_telecom_db.toml",
+    "raw_result_sha256": "4147f342af7d378e21b24f5a3439c64a4303679626ee63219c0abcb28d7c5ae0",
+    "row_id": "rl:00002",
+    "source_id": "telecom_1"
+  },
+  {
+    "basis": [
+      "DB",
+      "COMMUNICATE"
+    ],
+    "db_path": "tau2_rl_database/tau2_airline_db.json",
+    "raw_result_sha256": "0fce56a8ec03943cf755406a5e16dd4c0e46d7087a39720e07f4292cdd7dd398",
+    "row_id": "rl:00003",
+    "source_id": "airline_2"
+  },
+  {
+    "basis": [
+      "DB",
+      "COMMUNICATE"
+    ],
+    "db_path": "tau2_rl_database/tau2_airline_new_db_3.json",
+    "raw_result_sha256": "f35531f9ff9cd057d37a0e70af71820fe9aeae179683c447771222e9d64ca20d",
+    "row_id": "rl:00005",
+    "source_id": "airline_4"
+  },
+  {
+    "basis": [
+      "DB",
+      "COMMUNICATE"
+    ],
+    "db_path": "tau2_rl_database/tau2_airline_new_db_2.json",
+    "raw_result_sha256": "2af664533b714193a4e7825c81da18a7711d7badb2f7574c33d718d1a8598bcc",
+    "row_id": "rl:00007",
+    "source_id": "airline_6"
+  },
+  {
+    "basis": [
+      "DB",
+      "COMMUNICATE"
+    ],
+    "db_path": "tau2_rl_database/tau2_retail_new_db_1.json",
+    "raw_result_sha256": "b4f608b86ffd141a301c54d300da1276151e04ca97c9ce00b6a84c9feaf727f1",
+    "row_id": "rl:00010",
+    "source_id": "retail_1"
+  },
+  {
+    "basis": [
+      "DB",
+      "COMMUNICATE"
+    ],
+    "db_path": "tau2_rl_database/tau2_retail_new_db_3.json",
+    "raw_result_sha256": "f03fa3689c1c02ef474cb18bda41499e60bf1b3d5ff3df32f206c41169bf9022",
+    "row_id": "rl:00012",
+    "source_id": "retail_2"
+  },
+  {
+    "basis": [
+      "DB",
+      "COMMUNICATE"
+    ],
+    "db_path": "tau2_rl_database/tau2_retail_new_db_2.json",
+    "raw_result_sha256": "aff0aafd3ba3d2f8a47a700d5d02cdaec23bceb59309348132f39164a7cd9b47",
+    "row_id": "rl:00017",
+    "source_id": "retail_3"
+  },
+  {
+    "basis": [
+      "DB",
+      "COMMUNICATE"
+    ],
+    "db_path": "tau2_rl_database/tau2_airline_new_db_1.json",
+    "raw_result_sha256": "6c6db9e19ccafbde17b4e6925dd6bff1a690b9cb1ce0c805cf7237e82e8f7d05",
+    "row_id": "rl:00027",
+    "source_id": "airline_18"
+  },
+  {
+    "basis": [
+      "DB",
+      "COMMUNICATE"
+    ],
+    "db_path": "tau2_rl_database/tau2_retail_new_db_4.json",
+    "raw_result_sha256": "492551e8c3e40aa5cba161471fc399d7a7868b9aaa9a6bc2edbbae61e6a4ef9e",
+    "row_id": "rl:00047",
+    "source_id": "retail_12"
+  },
+  {
+    "basis": [
+      "ENV_ASSERTION"
+    ],
+    "db_path": "tau2_rl_database/tau2_telecom_db.toml",
+    "raw_result_sha256": "f128583c5c51603ce77dc94360ac6537b2f79f5d078b8ef8e284c1e7823a937f",
+    "row_id": "rl:00073",
+    "source_id": "telecom_9"
+  },
+  {
+    "basis": [
+      "ENV_ASSERTION",
+      "ACTION"
+    ],
+    "db_path": "tau2_rl_database/tau2_telecom_db.toml",
+    "raw_result_sha256": "992eb705991b6ba494184f647480226c56b0b479437f20f448146c184d07002e",
+    "row_id": "rl:00140",
+    "source_id": "telecom_17"
+  }
+]

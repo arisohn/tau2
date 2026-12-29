@@ -1,0 +1,12 @@
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.gz filter=lfs diff=lfs merge=lfs -text
+*.sqlite filter=lfs diff=lfs merge=lfs -text
+audit.csv filter=lfs diff=lfs merge=lfs -text
+sft.jsonl filter=lfs diff=lfs merge=lfs -text
+rl.jsonl filter=lfs diff=lfs merge=lfs -text
+/data/*.jsonl filter=lfs diff=lfs merge=lfs -text
+/data/tau2_rl_database/*.json filter=lfs diff=lfs merge=lfs -text
+/work/tau2/data/tau2/domains/airline/db.json filter=lfs diff=lfs merge=lfs -text
+/work/tau2/data/tau2/domains/telecom/tasks_full.json filter=lfs diff=lfs merge=lfs -text
+/work/tau2/data/tau2/results/final/*.json filter=lfs diff=lfs merge=lfs -text
+/work/tau2/web/leaderboard/public/submissions/**/trajectories/*.json filter=lfs diff=lfs merge=lfs -text

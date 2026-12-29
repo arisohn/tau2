@@ -1,0 +1,195 @@
+{
+  "admitted_dialogs": 2047,
+  "agreement": {
+    "rl": {
+      "confusion": {
+        "M_M": 120,
+        "M_P": 9,
+        "M_U": 15,
+        "M_X": 12,
+        "P_M": 11,
+        "P_P": 1481,
+        "P_U": 36,
+        "P_X": 8,
+        "U_M": 3,
+        "U_P": 26,
+        "U_U": 53,
+        "U_X": 9,
+        "X_M": 7,
+        "X_P": 8,
+        "X_U": 16,
+        "X_X": 168
+      },
+      "exact": 1822,
+      "n": 1982,
+      "pass_agreement": 1884
+    },
+    "sft": {
+      "confusion": {
+        "M_M": 8,
+        "P_M": 1,
+        "P_P": 972,
+        "P_U": 3,
+        "P_X": 1,
+        "U_P": 23,
+        "U_U": 34,
+        "U_X": 8,
+        "X_M": 1,
+        "X_P": 1,
+        "X_U": 1,
+        "X_X": 16
+      },
+      "exact": 1030,
+      "n": 1069,
+      "pass_agreement": 1040
+    }
+  },
+  "codex": {
+    "policy": {
+      "rl": {},
+      "sft": {
+        "M": 18,
+        "P": 314,
+        "U": 171,
+        "X": 40
+      }
+    },
+    "primary": {
+      "rl": {
+        "M": 156,
+        "P": 1536,
+        "U": 91,
+        "X": 199
+      },
+      "sft": {
+        "M": 373,
+        "P": 30830,
+        "U": 1551,
+        "X": 777
+      }
+    },
+    "repeat": {
+      "rl": {
+        "M": 141,
+        "P": 1524,
+        "U": 120,
+        "X": 197
+      },
+      "sft": {
+        "M": 10,
+        "P": 996,
+        "U": 38,
+        "X": 25
+      }
+    }
+  },
+  "dialogs": 2499,
+  "domains": {
+    "rl": {
+      "airline": {
+        "EXCLUDE": 107,
+        "HOLD": 301,
+        "USE": 740
+      },
+      "retail": {
+        "EXCLUDE": 62,
+        "HOLD": 151,
+        "USE": 350
+      },
+      "telecom": {
+        "HOLD": 17,
+        "USE": 254
+      }
+    },
+    "sft": {
+      "airline": {
+        "EXCLUDE": 4253,
+        "HOLD": 575,
+        "USE": 8014
+      },
+      "retail": {
+        "EXCLUDE": 807,
+        "HOLD": 1765,
+        "USE": 8823
+      },
+      "telecom": {
+        "EXCLUDE": 6922,
+        "HOLD": 129,
+        "USE": 2243
+      }
+    }
+  },
+  "findings": {
+    "E_CODEX_X": 942,
+    "E_DB_CROSS_USER_WRITE": 3,
+    "E_DUPLICATE": 9,
+    "E_LABEL_CONFLICT": 2078,
+    "E_LABEL_NEGATIVE": 6637,
+    "E_ORDER_STATUS": 1,
+    "E_POLICY_BASIC": 1,
+    "E_POLICY_BILL": 19,
+    "E_POLICY_MIXED": 1898,
+    "E_POLICY_MULTI": 2658,
+    "E_POLICY_ORDER_STATUS": 1,
+    "E_REWARD_EMPTY": 1,
+    "R_BAG_RULE": 1,
+    "R_BASIC_CHANGE": 21,
+    "R_BOOKING_PAYMENT": 1,
+    "R_CANCEL_RULE": 5,
+    "R_CODEX_DISAGREE": 198,
+    "R_CODEX_M": 440,
+    "R_CODEX_U": 1605,
+    "R_DB_AMBIGUOUS_AUTH": 11,
+    "R_DB_BILL_ASSERTION": 4,
+    "R_DB_CROSS_USER_READ": 7,
+    "R_DB_IDENTITY": 11,
+    "R_DB_KNOWN_ASSET": 5,
+    "R_DB_RETAINED_FLIGHT": 1,
+    "R_FLIGHT_ROUTE": 52,
+    "R_FLIGHT_TIME": 23,
+    "R_MULTIPLE_REWARDS": 2,
+    "R_OBSERVATION_CLONE": 180,
+    "R_OBSERVATION_VARIANT": 182,
+    "R_POLICY_PARALLEL": 1489,
+    "R_POLICY_TRANSFER": 2,
+    "R_REWARD_READ_ONLY": 67,
+    "R_REWARD_REPEAT_WRITE": 2,
+    "R_REWARD_SAME_ITEMS": 2,
+    "R_REWARD_UNCHANGED": 10,
+    "R_TARGET_LEAK": 3,
+    "R_TOOL_DEVICE_SIDE": 16,
+    "R_VARIANT_UNCHANGED": 2,
+    "W_CLEAN_SYSTEM": 22136,
+    "W_DB_DYNAMIC_RESERVATION": 62,
+    "W_MULTIPLE_TARGETS": 231,
+    "W_POLICY_CONFIRM": 33,
+    "W_STRIP_REASONING": 33531,
+    "W_TRACE_POSITIONAL": 22103
+  },
+  "jobs": {
+    "policy": 268,
+    "primary": 1926,
+    "repeat": 288
+  },
+  "policy_changes": 165,
+  "reviewed": {
+    "policy": 543,
+    "primary": 35513,
+    "repeat": 3051
+  },
+  "splits": {
+    "rl": {
+      "EXCLUDE": 169,
+      "HOLD": 469,
+      "USE": 1344
+    },
+    "sft": {
+      "EXCLUDE": 11982,
+      "HOLD": 2469,
+      "USE": 19080
+    }
+  },
+  "total": 35513,
+  "uninspected": 0,
+  "workers": 100
+}

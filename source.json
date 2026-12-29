@@ -1,0 +1,54 @@
+{
+  "dataset": "inclusionAI/AReaL-tau2-data",
+  "revision": "86971dc03da6e7c1a7933295e05b84aab8215386",
+  "rows": {
+    "sft": 33531,
+    "rl": 1982
+  },
+  "files": {
+    "tau2_rl_database/tau2_airline_db.json": {
+      "bytes": 7042725,
+      "sha256": "1af9fea6e03ca7ca15a22bb3fcaf3e351393e3fc9070b6777947da8996f7531b"
+    },
+    "tau2_rl_database/tau2_airline_new_db_1.json": {
+      "bytes": 21412748,
+      "sha256": "b69dbaee93456de6a612bd2ea5174225afe746be4e109c075a9f4db15aaa56c3"
+    },
+    "tau2_rl_database/tau2_airline_new_db_2.json": {
+      "bytes": 20841499,
+      "sha256": "a8a5201ee4f4959bd38787089957029846f79760bf26a9756f996aab166cf1ad"
+    },
+    "tau2_rl_database/tau2_airline_new_db_3.json": {
+      "bytes": 7082202,
+      "sha256": "82255bf2b6c92de4328b401c1a7d8b844d4bdd15746fe00575ee36b2044732b1"
+    },
+    "tau2_rl_database/tau2_retail_new_db_1.json": {
+      "bytes": 7635287,
+      "sha256": "785b3fe40f8f9e9ac033bf3071c3f3bd27da4108ce68532fb4170be5d3a1c07e"
+    },
+    "tau2_rl_database/tau2_retail_new_db_2.json": {
+      "bytes": 10632839,
+      "sha256": "4cfa2f845239052f0e062328dbfb2b41477639079c123e957a473f9e192c0e4a"
+    },
+    "tau2_rl_database/tau2_retail_new_db_3.json": {
+      "bytes": 4069707,
+      "sha256": "2d872f166fa11da78df4dba12905e8dcf2e71d1873ec2a8f0c26c7d2a686e6e7"
+    },
+    "tau2_rl_database/tau2_retail_new_db_4.json": {
+      "bytes": 8622494,
+      "sha256": "00b2095d6351c958b546561f791663c413e83346b1becf59cd55a1c3a49b749b"
+    },
+    "tau2_rl_database/tau2_telecom_db.toml": {
+      "bytes": 9628,
+      "sha256": "562d647ef9d7df8df91eafd8ee76036e707c8f9e32aaedc4a7fde06975aea2c0"
+    },
+    "tau2_rl_train.jsonl": {
+      "bytes": 8692745,
+      "sha256": "f7cd4c53c279819cf7c96da3986295f94bd613c0ee078715e8ac6238ad1e5cfb"
+    },
+    "tau2_sft_train.jsonl": {
+      "bytes": 874041865,
+      "sha256": "24bc4d479799ef5d5efec7a5388ea2de6bf5dc5ab7c2c83e9b5ee26fa5813804"
+    }
+  }
+}

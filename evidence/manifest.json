@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "policy": 543,
+    "primary": 35513,
+    "repeat": 3051
+  },
+  "engine": "Codex",
+  "files": {
+    "assignments.csv": "a092b1d50721d3d1be703970047f9dfaa1776c2bfaf66156b73824ee89b8523e",
+    "policy.csv": "8a882095e61d46adce22010141451a7692d503ba651e42dcd11df94e81370b0c",
+    "primary.csv": "06f276f1b3071d3fc6d400e75c466d0eb0b62348cda5241cd5f9bd4a7f24de27",
+    "repeat.csv": "3c2422227487ef7fc86d14bb86b24bbd8f7a9afa2f59f751eac1cc683b0d2e19"
+  },
+  "packets_verified": true,
+  "sources": {
+    "packets.py": "886068a320a7ba612928bbf95d404f72e1d33113262ee7145a7b7c1e760f38b4",
+    "policy_review.py": "214474a080f3ff2c1d24bd1e924619747aa1b146a84f21cc3049afe23ac16fd7",
+    "prompts/policy_review.md": "7a45fe846449ba280f292b2210e2bb33f8a12778ab2e405f5297285b7e0e3cc9",
+    "prompts/rl_alignment.md": "c145397e47bd8e329650159643dd53979302aa93c02218dad0cc0837da9d6df5",
+    "prompts/sft_alignment.md": "7ca14e4b50ecd873839c1f4b585afac7eb89637ab9559a6b67598d2324dcbe8a",
+    "remaining.py": "62d04f72b13591467f104a91dec69ae7afc2118aa721a0ffb4d096849e34cdfb",
+    "repeat.py": "48f0b3238771077b248cbc71f0bcf9e6f236ac5affa3a46b6be578e883b210d3",
+    "review.py": "012a7e3eb3b36bf05f4a80850a74ba67986ff870e3bbf51c22df9c234f044e74",
+    "source.json": "096802a415bf816c771b50b577f7c99a46e1a3dcc1163b563fd68c2b0fe72188"
+  },
+  "workers": 100
+}

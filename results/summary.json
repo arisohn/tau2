@@ -1,0 +1,322 @@
+{
+  "admitted_dialogs": 2047,
+  "agreement": {
+    "rl": {
+      "confusion": {
+        "M_M": 120,
+        "M_P": 9,
+        "M_U": 15,
+        "M_X": 12,
+        "P_M": 11,
+        "P_P": 1481,
+        "P_U": 36,
+        "P_X": 8,
+        "U_M": 3,
+        "U_P": 26,
+        "U_U": 53,
+        "U_X": 9,
+        "X_M": 7,
+        "X_P": 8,
+        "X_U": 16,
+        "X_X": 168
+      },
+      "exact": 1822,
+      "n": 1982,
+      "pass_agreement": 1884
+    },
+    "sft": {
+      "confusion": {
+        "M_M": 8,
+        "P_M": 1,
+        "P_P": 972,
+        "P_U": 3,
+        "P_X": 1,
+        "U_P": 23,
+        "U_U": 34,
+        "U_X": 8,
+        "X_M": 1,
+        "X_P": 1,
+        "X_U": 1,
+        "X_X": 16
+      },
+      "exact": 1030,
+      "n": 1069,
+      "pass_agreement": 1040
+    }
+  },
+  "codex": {
+    "policy": {
+      "rl": {},
+      "sft": {
+        "M": 18,
+        "P": 314,
+        "U": 171,
+        "X": 40
+      }
+    },
+    "primary": {
+      "rl": {
+        "M": 156,
+        "P": 1536,
+        "U": 91,
+        "X": 199
+      },
+      "sft": {
+        "M": 373,
+        "P": 30830,
+        "U": 1551,
+        "X": 777
+      }
+    },
+    "repeat": {
+      "rl": {
+        "M": 141,
+        "P": 1524,
+        "U": 120,
+        "X": 197
+      },
+      "sft": {
+        "M": 10,
+        "P": 996,
+        "U": 38,
+        "X": 25
+      }
+    }
+  },
+  "dialogs": 2499,
+  "domains": {
+    "rl": {
+      "airline": {
+        "EXCLUDE": 108,
+        "HOLD": 306,
+        "USE": 734
+      },
+      "retail": {
+        "EXCLUDE": 62,
+        "HOLD": 171,
+        "USE": 330
+      },
+      "telecom": {
+        "HOLD": 17,
+        "USE": 254
+      }
+    },
+    "sft": {
+      "airline": {
+        "EXCLUDE": 4253,
+        "HOLD": 575,
+        "USE": 8014
+      },
+      "retail": {
+        "EXCLUDE": 807,
+        "HOLD": 1765,
+        "USE": 8823
+      },
+      "telecom": {
+        "EXCLUDE": 6922,
+        "HOLD": 129,
+        "USE": 2243
+      }
+    }
+  },
+  "findings": {
+    "E_CODEX_X": 942,
+    "E_DB_CROSS_USER_WRITE": 3,
+    "E_DUPLICATE": 9,
+    "E_LABEL_CONFLICT": 2078,
+    "E_LABEL_NEGATIVE": 6637,
+    "E_ORDER_STATUS": 1,
+    "E_POLICY_BASIC": 1,
+    "E_POLICY_BILL": 19,
+    "E_POLICY_MIXED": 1898,
+    "E_POLICY_MULTI": 2658,
+    "E_POLICY_ORDER_STATUS": 1,
+    "E_REWARD_EMPTY": 1,
+    "E_SIM_NOOP": 1,
+    "R_BAG_RULE": 1,
+    "R_BASIC_CHANGE": 21,
+    "R_BOOKING_PAYMENT": 1,
+    "R_CANCEL_RULE": 5,
+    "R_CODEX_DISAGREE": 198,
+    "R_CODEX_M": 440,
+    "R_CODEX_U": 1605,
+    "R_DB_AMBIGUOUS_AUTH": 11,
+    "R_DB_BILL_ASSERTION": 4,
+    "R_DB_CROSS_USER_READ": 7,
+    "R_DB_IDENTITY": 11,
+    "R_DB_KNOWN_ASSET": 5,
+    "R_DB_RETAINED_FLIGHT": 1,
+    "R_FLIGHT_ROUTE": 52,
+    "R_FLIGHT_TIME": 23,
+    "R_MULTIPLE_REWARDS": 2,
+    "R_OBSERVATION_CLONE": 180,
+    "R_OBSERVATION_VARIANT": 182,
+    "R_POLICY_PARALLEL": 1489,
+    "R_POLICY_TRANSFER": 2,
+    "R_REWARD_READ_ONLY": 67,
+    "R_REWARD_REPEAT_WRITE": 2,
+    "R_REWARD_SAME_ITEMS": 2,
+    "R_REWARD_UNCHANGED": 10,
+    "R_SIM_HANDOFF": 15,
+    "R_SIM_RETAIL_OVERREFUND": 1,
+    "R_SIM_RETAIL_VARIANT": 9,
+    "R_TARGET_LEAK": 3,
+    "R_TOOL_DEVICE_SIDE": 16,
+    "R_VARIANT_UNCHANGED": 2,
+    "W_CLEAN_SYSTEM": 22136,
+    "W_DB_DYNAMIC_RESERVATION": 62,
+    "W_MULTIPLE_TARGETS": 231,
+    "W_POLICY_CONFIRM": 33,
+    "W_SIM_ASSERT_NOT_SCORED": 195,
+    "W_SIM_PATCH_REQUIRED": 136,
+    "W_STRIP_REASONING": 33531,
+    "W_TRACE_POSITIONAL": 22103
+  },
+  "jobs": {
+    "policy": 268,
+    "primary": 1926,
+    "repeat": 288
+  },
+  "policy_changes": 165,
+  "reviewed": {
+    "policy": 543,
+    "primary": 35513,
+    "repeat": 3051
+  },
+  "simulation": {
+    "by_basis": {
+      "DB|COMMUNICATE": {
+        "n": 1285,
+        "outcome": {
+          "EXCLUDE": 1,
+          "HOLD": 25,
+          "PASS": 1259
+        },
+        "pairs_passed": 1284,
+        "reward_pairs": {
+          "1_0": 1284,
+          "1_1": 1
+        }
+      },
+      "ENV_ASSERTION": {
+        "n": 46,
+        "outcome": {
+          "PASS": 46
+        },
+        "pairs_passed": 46,
+        "reward_pairs": {
+          "1_0": 46
+        }
+      },
+      "ENV_ASSERTION|ACTION": {
+        "n": 13,
+        "outcome": {
+          "PASS": 13
+        },
+        "pairs_passed": 13,
+        "reward_pairs": {
+          "1_0": 13
+        }
+      }
+    },
+    "by_domain": {
+      "airline": {
+        "n": 740,
+        "outcome": {
+          "EXCLUDE": 1,
+          "HOLD": 5,
+          "PASS": 734
+        },
+        "pairs_passed": 739,
+        "reward_pairs": {
+          "1_0": 739,
+          "1_1": 1
+        }
+      },
+      "retail": {
+        "n": 350,
+        "outcome": {
+          "HOLD": 20,
+          "PASS": 330
+        },
+        "pairs_passed": 350,
+        "reward_pairs": {
+          "1_0": 350
+        }
+      },
+      "telecom": {
+        "n": 254,
+        "outcome": {
+          "PASS": 254
+        },
+        "pairs_passed": 254,
+        "reward_pairs": {
+          "1_0": 254
+        }
+      }
+    },
+    "calls": 8921,
+    "commit": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+    "n": 1344,
+    "outcome": {
+      "EXCLUDE": 1,
+      "HOLD": 25,
+      "PASS": 1318
+    },
+    "pairs_passed": 1343,
+    "primary_rollouts": 2688,
+    "probes": {
+      "1_0": 195
+    },
+    "reward_pairs": {
+      "1_0": 1343,
+      "1_1": 1
+    },
+    "telecom_sync": {
+      "assertions": 291,
+      "control_db_repairs": 19,
+      "control_reward_changes": 0,
+      "evaluator_sha256": "d06c7f09d94a0a1179c648f0f9edd668efaa3f0be337fef2db9aff665d728c0a",
+      "handoff_controls": {
+        "transfer_to_human_agents=0": 13
+      },
+      "installed_repeat_pairs": 254,
+      "omissions": {
+        "enable_roaming=0": 84,
+        "refuel_data=0": 96
+      },
+      "original_and_patched_rollouts": 1016,
+      "original_fields": {
+        "surroundings.mobile_data_usage_exceeded": 52,
+        "surroundings.mobile_data_usage_exceeded|surroundings.roaming_allowed": 44,
+        "surroundings.roaming_allowed": 40
+      },
+      "pending": 0,
+      "reference_calls": 729,
+      "regression_controls": 118,
+      "restored": 136,
+      "retested": 136
+    },
+    "transfer_control": {
+      "0": 13,
+      "1": 15
+    },
+    "uncached_repeat_pairs": 11,
+    "unexecuted": 0
+  },
+  "splits": {
+    "rl": {
+      "EXCLUDE": 170,
+      "HOLD": 494,
+      "USE": 1318
+    },
+    "sft": {
+      "EXCLUDE": 11982,
+      "HOLD": 2469,
+      "USE": 19080
+    }
+  },
+  "total": 35513,
+  "uninspected": 0,
+  "workers": 100
+}

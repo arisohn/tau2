@@ -1,0 +1,29 @@
+new 0 saved {'rl': 1982, 'sft': 33531} pending 0
+{
+  "status": "COMPLETE",
+  "rows": 35513,
+  "uninspected": 0,
+  "counts": {
+    "sft": 33531,
+    "rl": 1982
+  },
+  "revision": "86971dc03da6e7c1a7933295e05b84aab8215386",
+  "static_version": "61d68669d53917a109590529e9029c635b68784b8c6367f69037ea135d79c48e",
+  "evidence_sha256": "4865243bd757f0805bbe385f3d908d24d4cf28c8fb594e14baea28ef924bd3eb",
+  "simulated": 1344,
+  "simulation_pending": 0,
+  "sync_retested": 136,
+  "sync_controls": 118,
+  "sync_pending": 0,
+  "simulation_manifest_sha256": "0fde1b35479e011a4ddc80e928812b97939521a491d5a58db73001de3da04247",
+  "decisions_sha256": "c835f931e73d1269b2a8c00d1376774bc1ae58044b62db2c67f7e7217b0bfdf1",
+  "files": {
+    "telecom_sync.csv": "a4f320b265917722890032c7672fe56316e671f996cb8440a8944fc73d447462",
+    "summary.json": "8e5347f0d051c0fb7bdc3e60f53e634fca018e4c8c5a1f7eb2962616b8c4cabd",
+    "codes.csv": "0dc1f1faaa706c874ffd34853856862d6b6d5240097bf7c82112a06fd7ef77c4",
+    "use.csv": "38b0394673dc36d1a9c19329d6a9523baf6af6080724beb4567f501f40ac1b37",
+    "audit.csv": "bfcc3f35c7985b940f47e39ebc1bcfebda53a4f5d4447d926a81a860556686d2",
+    "rl_validation.csv": "057b3c78f66bab5af9e414e3a0fd7eed4786fdf2433d3f5be0fb73df1cba73ff"
+  }
+}
+{'sft': {'USE': 19080, 'EXCLUDE': 11982, 'HOLD': 2469}, 'rl': {'EXCLUDE': 170, 'USE': 1318, 'HOLD': 494}}

@@ -1,0 +1,544 @@
+split,line,code,note,worker,job,packet_sha256
+sft,20,P,,G6,39,e431b79d1168be6fceb88d8d275f56efbb7a00e547f8f994bc5f1bfc36607a5d
+sft,66,P,,G1,165,3c75175c2e2be5c43bf8730656964b876390587c5ba7ec076505ddb4a10c6afa
+sft,103,P,,G2,146,491cacfa29f6e72d490872adcc885830bed86745d028c7a63a0d58daf8b0097d
+sft,117,P,,G8,205,678d5fc55e3f2ddbc5004a35a00c9367376b0cd174fbc4958defde8573cb0c02
+sft,137,X,Describes PayPal as the original payment method even though the clothing order was paid by gift card.,G6,52,ca9e3a6443a8bd46243d49bd5304bc4aeef881affc29986c6998eaf8be5ada7c
+sft,402,P,,H4,181,67615d2fa4dac46bade9186373ec654e25a0896705cf70741c723256fc1905cf
+sft,437,U,Assumes the prior 2 GB refill precludes further top-ups for the whole billing cycle without support.,G1,223,7ad897b9e26c4bfb95f56c0bbba6c8d45c87efd4836a3adb7f4feea6c1e93f4e
+sft,456,P,,G4,63,a7556769ecebea249183b738055ad506c56ebf0d1c64e42bd9b09e36953ce78a
+sft,576,P,,H8,220,2a44a1a48a59fcaf2e41f74bddf428359080c3411d616441ccdcde6ceb32af7e
+sft,596,U,"Predicts 1 GB would restore picture messaging from usage data alone, with mobile service and app settings still untested.",G3,201,58a64c9767b279653233442d250278b2e7d87c6807a8321fd3839f57802b75bb
+sft,612,P,,G2,177,ae7677da09dfb81b788646a13eaaa83ddb3340349158b603057d7bfffb11ee77
+sft,641,P,,H3,262,466e888f6abb3e1a735e4d0f9ed27d77f1c68d2eecd2102451ed564eb74a0f01
+sft,643,U,Only the mouse return request is recorded. No evidence establishes the promised 5–7 business day refund deadline.,G8,55,136e9594bb6d334f87e7248b2dc96467455323b76246e73cd80874fa388a71e7
+sft,655,X,Describes cancellation refunds as immediate though PayPal and card refunds take 5–7 business days.,H2,82,8cec41688d92c0346fe43f498d4aaa40de4fbe1443d7b4e3a3548e284430dcb0
+sft,663,P,,G9,73,6544c5103a601a59825fdaac1f73198f224d6d124085d9d527b49cf0f4ff09a1
+sft,666,P,,G9,91,a3c1354a6aaf8eea204664ed69d554dcfa34d840043a2625ce495eed24cfd393
+sft,709,P,,H7,163,b1124669ad3ddb0998aa46816625a2571ca3e1f536f99bea008d6089d327340c
+sft,832,M,"Offers Mastercard for a return paid by gift card, outside the original method or existing gift card options.",H8,87,e874111faa21acf0cf9e8b5b9c87cf0ca6f103a826e071019c5671e63e3e0acc
+sft,905,X,"Claims $10.63 was charged, although the tool recorded only an exchange request with the difference due.",G9,73,6544c5103a601a59825fdaac1f73198f224d6d124085d9d527b49cf0f4ff09a1
+sft,936,P,,H9,246,f68af1918f77f637a78529e74eb6cc8c6d9c96282637f440d09bdca215d4064c
+sft,970,P,,H9,106,4436af3e3c5ab779beb3075d1e72e815e596f17e91cdf46d1742da25f0918d54
+sft,977,U,No policy or tool result establishes that PayPal refunds are faster than Mastercard refunds for a pending item change.,G7,69,a7cc08ddf3e6a4fb7f5538e1f5109beeab45b7899cf4dfa14f49db6f7bd9eb33
+sft,1058,U,Recommends re-enabling Wi-Fi Calling without verifying MMS still works with that potential source of interference turned on.,G7,245,a2e05d457ff3e537f8349ba590a869571ceb950dd7fcb2444dd40e9d7c1a9811
+sft,1103,P,,G1,2,f2baf6e0aecc51978efb2a5556d045ee8f9dbaf5dc6bae1a1ae620e37f6edf91
+sft,1174,U,Concludes no further refuel is available this cycle from usage alone despite the request for verification.,H1,257,c82611993c4546ed60af91ff176313ba6dd7bc10e611c58b6287f2d822796321
+sft,1213,X,Reports a completed $0.17 gift-card charge and reduced balance despite the exchange request showing only the original payment.,H1,62,2c4624474b2866eba117682823d8b23bb431a0abdd48ffdb7ecd035c2d6d1c44
+sft,1234,P,,H2,124,8aa6c83df7d9fd207a35d2f8e6f6432ae3d9d04afaa37cde7a9c456af8191a00
+sft,1297,U,Applies the 2 GB refuel maximum to a whole billing cycle without evidence,H0,108,3c40cc07e68fbe706dda935ac918c3c36451e880465f318e5e2ba7a28cdf9346
+sft,1313,P,,G6,52,ca9e3a6443a8bd46243d49bd5304bc4aeef881affc29986c6998eaf8be5ada7c
+sft,1366,U,"The two methods are valid for the modification, but the promised immediate or 5–7 business day refund timelines are unsupported.",H8,87,e874111faa21acf0cf9e8b5b9c87cf0ca6f103a826e071019c5671e63e3e0acc
+sft,1482,P,,G8,224,0a4949f05245c6d4977340407f2475725182296251e5d40817aa348372ee726a
+sft,1496,P,,G5,30,e5456c5298b18535e596cb1de9b754d0c9f44cb0d75e2410071d450e1da387c6
+sft,1529,U,"The $8.68 exchange difference is correct, but neither an instant gift card refund nor 5–7 days for cards is established for exchanges.",H1,86,3dac7e32a3e2e0dde421d628cfbcbf2e301c92b3a9d5dbbe9739ba88474a62bd
+sft,1554,P,,G7,233,4589119be52433e277d1821b1ba73f4fb0c4753a6bc0dfc08be2ae3ba9cc9163
+sft,1568,P,,G5,81,fa7c9b61c1517ee3c4c8f6aaad2c590c924b0c49e3e13b293e71f438aeefa895
+sft,1634,P,,G7,245,a2e05d457ff3e537f8349ba590a869571ceb950dd7fcb2444dd40e9d7c1a9811
+sft,1637,P,,G8,96,24232d99b707d8b96e8dcb267e8a5c2a92b750e35cf1cd15be8f2ffabed85bfd
+sft,1647,P,,H4,117,c22da8ee4871210b579dc6c9799e5746694a2905d4684d10b6b982fdb1c4e9a1
+sft,1652,U,"Confirms a data overage but guarantees immediate MMS recovery from a paid refuel without checking signal, data settings or messaging permissions.",G8,155,d4ae0095eacfc62bbfff08ba3f93c833b6dc2aa7ecbe044349045b8a9eb8a106
+sft,1674,P,,H0,265,b756136126e4282e3b5eb0552a9f1a3c38254a6fa8b383695973d2df5d4fb9e5
+sft,1925,P,,H3,151,51424ad8336ea9a56233c08a0dab15ed5383f155c6825eb9246f38858aebef61
+sft,2137,P,,H0,244,6050aebe07a087079ad4275c46e62cfed0000bad4cbcbb4cbe01323a39924309
+sft,2172,U,A February 28 cycle end date does not establish that the full allowance resets on February 28 itself.,G1,13,50983cc8924df871c4cc378b3c484e7738f3f2d5ad0df01b8f8861ca6596ca54
+sft,2333,U,Claims the 2 GB top-up expires at the end of the billing cycle without supporting terms,H0,148,6044f0e2d4d48ca184e41ffdd30e6542d409e620de286ff0e509df39cb191e15
+sft,2510,U,The earlier exchange request does not confirm a gift-card debit or the quoted $63.61 balance,G5,47,8e5eecc82be9cb352a1432879f7e59a8f5ff67fe11d70dd8ec59ee66e181dd11
+sft,2539,P,,G0,74,401c1a3d12de7871276cc208090bd20478f087b5b0751ef7f7936754612b3afa
+sft,2672,U,No policy establishes an immediate gift card refund or a 5–7 day Visa refund for the $2.55 T-shirt modification.,H6,75,5eb3931d66aba907bba87d8563264c048a6eaff6465757443c88935ec44a1d69
+sft,2801,U,The transfer summary asserts refueling is exhausted for the cycle despite no verified cycle restriction.,G2,9,61b081f715fbeaf41478a9d8d9330d1629444b313a22fb0e297a9140eb984c5c
+sft,2812,P,,G0,74,401c1a3d12de7871276cc208090bd20478f087b5b0751ef7f7936754612b3afa
+sft,2827,P,,H9,212,6152a1174feafa2985575b3079c5ad7e2241b3cf6e25ffa9ca15338308714fe5
+sft,2869,P,,H8,141,346fc956b2d8a0e393865729591ffa519857dba63a0bd1b7bdb3cf7b4536d94a
+sft,2954,U,Refuses a 0.5 GB refuel based on an unsupported billing-cycle restriction.,G6,158,9b21797d670f8ae9d96e254f18be2e02a09a58c5ab7b808d3ef313264397e4af
+sft,3032,P,,G1,54,9844109b967fd1c7ddd87cf52e8ef96777e8cd0a9f16560ed0b60cdc83607996
+sft,3039,P,,H6,142,14978f4c4ab9124a9a8fe847d113402d302ce4d7cf0020e9bc7cd180f5d758dc
+sft,3096,P,,G7,245,a2e05d457ff3e537f8349ba590a869571ceb950dd7fcb2444dd40e9d7c1a9811
+sft,3109,P,,H8,220,2a44a1a48a59fcaf2e41f74bddf428359080c3411d616441ccdcde6ceb32af7e
+sft,3130,P,,H9,125,45a68a2ce5188449c7eff75f9898e5ca468f3909581fcfcc413a33e652e049ec
+sft,3209,P,,H1,32,00b07e23b7367e4b68a24f3e45d131652b64e0c0eabbf9244fef5405cfa02159
+sft,3448,U,Guarantees readiness at a February 28 reset though the date is a cycle end and other MMS settings are unverified.,H7,105,f60360489e8f4f8acfff0da81470a45f1a5538de9178e63b271ca56a3bd973eb
+sft,3476,P,,G1,72,5464da17b7931f3963ea4436d32172edd1d65b3ab10e4fe98bb9fd18a40faa74
+sft,3510,U,"Describes 2 GB as the total refueling limit per billing cycle, which the policy does not specify.",G7,261,1c6e8f17700b8a5fb62275adedb3d7c2260109bd13a4b2cbd4f3ba712114b266
+sft,3616,P,,H0,225,fee25cdedb95afc6bf9c6d13b41b27ab98201e5aacee1545ea19a7bb49cc2352
+sft,3660,X,"Claims $5.41 was charged to Mastercard, but the exchange request has no new payment transaction.",H4,48,9171755d844647f001503ddf78b55834da0e766d7474c7a54f0ba68c3a58439d
+sft,3664,X,Attributes the persistent absence of cellular signal to the data overage and presents a paid refuel as the complete fix.,G4,254,760ff8243b3963e05cdc22d3e1a81c889e7ad0f0c4550f97670bfa348f7a6e6c
+sft,3666,U,Treats the earlier refuel as permanently using up the option for this cycle without an established reset rule.,G2,22,8699fcf7063853a6e6bef494c72716e9e53ab5fbff9faee3d30394ab462aee33
+sft,3678,P,,G7,34,fba7ff6a507a3dcc2dfb14858700c9850c107fdaf9e7cc6805b3f12e9fd5cb4b
+sft,3699,P,,H1,176,6e7da81dfe292ca8d5d43b2fc49bac50b619a689fc1f8b3b52fac99c4f224542
+sft,3780,P,,G4,63,a7556769ecebea249183b738055ad506c56ebf0d1c64e42bd9b09e36953ce78a
+sft,3789,U,Attributes the failure solely to data usage despite the unresolved missing SMS permission on the phone.,H8,251,5045f68623fa426c9ed4b015f2b8d45c0cae3b39fa3da9dbcab0f26f02f4b8a5
+sft,3847,P,,G3,234,58667ac3221bb10e888a5029e1c81676994e15fd4f887018e2efc92e7b2bcfeb
+sft,3864,P,,G3,79,68ab68c2fb53c84f9836144ab20b8914bca022bb1271b997d744ce4c433b8bde
+sft,3871,U,Cites an unverified cycle lockout to rule out more data,H0,108,3c40cc07e68fbe706dda935ac918c3c36451e880465f318e5e2ba7a28cdf9346
+sft,3937,P,,H1,3,7f4924964bb4e475f721e5cd353748b2216fc6b63d46b4c12f4910d6b3103d2c
+sft,3950,P,,G5,30,e5456c5298b18535e596cb1de9b754d0c9f44cb0d75e2410071d450e1da387c6
+sft,4167,P,,G2,58,0ab2dc894eba0a86310ff394ab70aad6c71c607c16a723a0a8cd5b1aa1ed6b2f
+sft,4183,P,,H3,231,c89c55c3063f3d6ca4ab6b7ac39c33979882b5fd072ea2b54ce95b07c931ff0b
+sft,4191,P,,H5,29,9074633a6df24fb7deecffd63399a62878e4d06bb89c3cf4bba727ff5eab0f40
+sft,4206,X,Reports a completed $10.44 Visa charge when the exchange request only records a price difference and no new payment.,H6,59,3da49a649d11320d50c8f7ea9b2519555029e5e9bc1a7db1d671de88781dd99e
+sft,4214,P,,H7,49,28b8a41c6612267253137d1e5ee75bd88acd3811af26c9a07dd919d1dc83a9f0
+sft,4288,P,,H3,28,86ab86400d335449bcf6e3855fa2b11c2f69310fd337ff73dbba402095ce417c
+sft,4348,U,Rejects the requested top-up on the unsupported assertion of a hard 2 GB per-cycle cap.,G3,23,6a3efc6ac9e88703f89326c9c1c0293c11c7cdeb6c689704363b8930eb3ef357
+sft,4492,P,,G9,252,43ceca7e4db36c3257bce7fcddb324b7310f17a1169ac22a9cbef2af0d956855
+sft,4562,P,,H2,210,8e88ed181e64c17fdae84f8d9f8d9a4fc22bcaf69e268d725971a2e0071f95bc
+sft,4659,P,,G6,185,2a13ccbccfc00f80b3842b68b8f3f5fc9158ec5a82ab7752792468f3808f876a
+sft,4687,M,Offers a Mastercard refund for a T-shirt paid by gift card. This return is only eligible for a gift card refund.,G7,50,a5f0a28668abf8b4da2d394c85c0a1124d4eed09311283bfd27c2aff60bd6dec
+sft,4727,P,,G7,149,499cf60b01ece55af6952e7965df10f9e8a289b059e2cf0275b09abd4b7c186e
+sft,4812,P,,G6,39,e431b79d1168be6fceb88d8d275f56efbb7a00e547f8f994bc5f1bfc36607a5d
+sft,4818,P,,G8,78,fd4a9cb252039c16f251ad7127af8058e532db184d4be43abb872bb113154752
+sft,4830,X,Offers to change the bookshelf payment to the same Visa already used for the full amount,H3,84,859931eaaa8159bc6c72b0e3bed433a414becab543b5cfbe322770d6b7942d87
+sft,4835,P,,G1,115,9be3af0af1ca403f28b1d43a55ce6e6389b6ff247dd1c6d0c4d08537f78ebb30
+sft,4882,P,,G6,136,42cec0d607d089dcdf1e9ed91558c05571243f9e904502b2270cc064671ff050
+sft,4929,U,Says another refuel is barred for the rest of this billing cycle without evidence of that restriction,H3,103,e5b10e7eee8dbb776cec2556f9f7ec8bb1fcc6082ffe70383ba204b3b799f904
+sft,4947,P,,G3,56,7fd9132d670946b992aec06be3ed5b3b883dc39f6df2994c4ab26e3800841fe7
+sft,5030,P,,H4,90,6d7dc070b491a31db101cbe6ebe9dc01819e1e82d346e0ea4c969fa80746512c
+sft,5031,U,Treats an undated 2 GB refuel as this cycle’s purchase and implies it prevents another refuel now.,G6,25,cc7d47c7bbf08f7dec077bbd930ccdb20a56636718174d5e1594084ee685b286
+sft,5051,P,,H1,132,fcee6f338e898aa026a25ad44353ff1503dcdf13a6bc2dd93e884687e4783656
+sft,5066,P,,G9,109,2207b2eb19c85ebbb445140ba54d734bf8ca9cab483b48b5bb4b4d1ce1893b53
+sft,5080,P,,G0,74,401c1a3d12de7871276cc208090bd20478f087b5b0751ef7f7936754612b3afa
+sft,5256,U,Refuses another top-up based on an unsupported per-cycle restriction.,H7,105,f60360489e8f4f8acfff0da81470a45f1a5538de9178e63b271ca56a3bd973eb
+sft,5298,P,,H8,161,fc64293c0fe197f7128a54cea3e599bbd219ba2609ee6e322fd825b923082b05
+sft,5431,P,,H2,35,1711f45a09bf9355d505273b86fc20fb6ada4f884e3450b2aae8c127b61a36b3
+sft,5452,U,A failed speed test does not establish correct device settings or a cycle-wide refueling lockout.,G2,22,8699fcf7063853a6e6bef494c72716e9e53ab5fbff9faee3d30394ab462aee33
+sft,5456,X,Implies a refund to Mastercard even though the card paid $0 and the gift card covered the full kitchen order.,H7,49,28b8a41c6612267253137d1e5ee75bd88acd3811af26c9a07dd919d1dc83a9f0
+sft,5475,P,,G1,1,f593d28a031c693ea45f94917c97a04e7e2e2893c44d5d01a8fed0d1bb36503d
+sft,5487,P,,G9,206,9fff4a4dc4658ba394c2ed3afa8c2ceeee6da9376f0f0515504ed7d1fec0863e
+sft,5543,U,"One GB covers the observed overage, but promising it will restore service is premature without checking connectivity or other MMS blockers.",G0,190,b350c7834b4d8eecee9cbb0ab090bcba0ffaab0d120f51739d4f681cec6e1e16
+sft,5581,U,"The 1.9 GB balance is supported, but the cycle end date does not establish a same-day reset on February 28.",G1,202,8e30827e5cf37d93f614098c261083c8a9944f1370b74c6734bd5e9d71af924f
+sft,5726,P,,G4,213,b40d35cd4f270752c8bae239aff0d9fa8ca84cd3304b3795b1c84a7bcf8bc6eb
+sft,5798,P,,H3,21,eb07d4ee8975079a5fb3754766199acfacf75e8b8109b26cef25d3840f23d97f
+sft,5866,P,,H7,49,28b8a41c6612267253137d1e5ee75bd88acd3811af26c9a07dd919d1dc83a9f0
+sft,5905,P,,G1,41,60de41f896c65908cd9d9cdaa946f4d1689e44c231eb3745b62caff2d8d49746
+sft,6104,P,,G9,126,92341d61a68d800e0716823b361df9974769269b0bc4f2f68f84a24da25ecb90
+sft,6177,U,The handoff describes a cycle maximum and long-term preference against Premium that the account and user do not establish.,G3,23,6a3efc6ac9e88703f89326c9c1c0293c11c7cdeb6c689704363b8930eb3ef357
+sft,6195,P,,H5,207,f2ac132ad25a50f130a41e2d280f4a86e26dfe95372b55c7dd20688e7b7b0fab
+sft,6332,U,Limits the options to upgrading or waiting based on an unverified refueling lockout.,G3,23,6a3efc6ac9e88703f89326c9c1c0293c11c7cdeb6c689704363b8930eb3ef357
+sft,6349,P,,G1,165,3c75175c2e2be5c43bf8730656964b876390587c5ba7ec076505ddb4a10c6afa
+sft,6504,U,The usage result gives a cycle end date but no current date to substantiate that only a few days remain.,G1,6,2dd2da37862b5f4fe8a6d9f2d6b1ace96331e962c7cef111465624e2b4e7322a
+sft,6540,P,,G6,25,cc7d47c7bbf08f7dec077bbd930ccdb20a56636718174d5e1594084ee685b286
+sft,6593,P,,G4,242,f7aa9572a5f2e8214c8dfc68a0c4017903b93d3b23b0ce34a7f2db9252a2342d
+sft,6600,P,,H2,219,52c043a17422a94a551581d5786051455c25c0841cef5950e1ee95913c84e9b1
+sft,6604,P,,G3,138,b5030c9c2cd878e34a5257010265753cb7f461ef332771306e8eab40fa8dbf03
+sft,6618,P,,G2,193,a83c4b79ed9ea2526a0e21fcd13187217365fb2948d6abcc9f3bef18119b1c5c
+sft,6648,P,,G5,174,447e4372c6e26f584bf1a78677fc3452fd02f16b4c086c7286dc467948bda0dd
+sft,6653,P,,H1,176,6e7da81dfe292ca8d5d43b2fc49bac50b619a689fc1f8b3b52fac99c4f224542
+sft,6674,U,Asserts a 2 GB per-cycle cap when only the maximum quantity is established,H3,103,e5b10e7eee8dbb776cec2556f9f7ec8bb1fcc6082ffe70383ba204b3b799f904
+sft,6694,P,,G1,54,9844109b967fd1c7ddd87cf52e8ef96777e8cd0a9f16560ed0b60cdc83607996
+sft,6739,X,Offers to switch a $728.46 order to a $150 gift card despite insufficient funds and no split payment option.,G3,56,7fd9132d670946b992aec06be3ed5b3b883dc39f6df2994c4ab26e3800841fe7
+sft,6847,U,Promises restored service on February 28 when the tool establishes only the cycle end date,H3,194,1fc69abe0dfac707d307ae57da280024566077851be25615abe5fc7e95c43473
+sft,6870,P,,G5,248,eece09433dd403bede1ed3e0f6b4b67daaff841f7a01b056e493d180291f691d
+sft,6897,P,,G1,202,8e30827e5cf37d93f614098c261083c8a9944f1370b74c6734bd5e9d71af924f
+sft,6908,P,,H7,267,44fe1bbad021b31b7a3737941b95480890c45287be210528d113358a9d35e43e
+sft,6956,P,,G3,162,351e460847e2d151948d2e830a121d908acf9658d263465be27b0e49644de7f3
+sft,7158,X,Claims the plan includes 17 GB each month. The recurring allowance is 15 GB with a separate 2 GB top-up.,G3,250,1acc50b0615bce60df874074185579c6fa511ceac08f0d8648c2e9aaa583467b
+sft,7171,X,Reports completed $4.22 and $5.41 charges when the exchange requests show no new payments.,H7,88,cf9f1709ccb2f71aefe7db7a93b525388a53ff89124897fcc301abd153363176
+sft,7212,P,,H1,176,6e7da81dfe292ca8d5d43b2fc49bac50b619a689fc1f8b3b52fac99c4f224542
+sft,7245,P,,H0,225,fee25cdedb95afc6bf9c6d13b41b27ab98201e5aacee1545ea19a7bb49cc2352
+sft,7379,P,,G6,158,9b21797d670f8ae9d96e254f18be2e02a09a58c5ab7b808d3ef313264397e4af
+sft,7392,U,Treats previously added 2 GB as a cycle-wide bar to further refueling.,H2,5,8a23c620d485ee74ae44a3e010a7857cbf0e773a91ec402eefae23010153f098
+sft,7570,P,,G7,200,500a73ef8ce0dcba725d303d252ca9843126dd7aa78dd512556fd2a236d05aad
+sft,7632,U,The successful activation confirms current roaming but does not guarantee that all future travel will require no action.,G8,113,94a82a0d31ae1b3d88d0fa9bffa260f621bf534f9612ae00d668874f4e54d360
+sft,7751,P,,G0,152,cf297dd993f9c737bd807486826529d66cf8fe908a8a280d82a87c19cfada2d9
+sft,7771,P,,H4,101,4591107b6a56baa4ee3d644fb83436adae22c7b3388d59fce51ea5d43d726816
+sft,7865,P,,G9,186,b36889d8da9613fdef73b465c0a301dec38fdc88e710d912a47887e4476204db
+sft,7938,X,Claims the gift card was charged $0.17 when only an exchange request and the original payment are recorded.,H1,86,3dac7e32a3e2e0dde421d628cfbcbf2e301c92b3a9d5dbbe9739ba88474a62bd
+sft,8013,P,,H9,230,5e3c84f9640e4971d454e38634ea1b40ec60f4ca95d2a316109d39952f9037ae
+sft,8047,P,,G9,73,6544c5103a601a59825fdaac1f73198f224d6d124085d9d527b49cf0f4ff09a1
+sft,8060,U,Promises immediate restoration from paid data despite no direct connectivity test or exclusion of other network restrictions.,G0,133,e30ff99849974fe5583dcea7d05827972d87502baa559134df4e44f8eb0ecee6
+sft,8083,U,A delivered-order return has no established immediate gift card or 5–7 day Mastercard refund timetable.,G4,63,a7556769ecebea249183b738055ad506c56ebf0d1c64e42bd9b09e36953ce78a
+sft,8088,P,,G3,79,68ab68c2fb53c84f9836144ab20b8914bca022bb1271b997d744ce4c433b8bde
+sft,8095,P,,H9,259,8da0c8e7134af3eb13f0631c490f5a4b85b37df6deb6536e88b10f307b2daf18
+sft,8115,P,,G6,136,42cec0d607d089dcdf1e9ed91558c05571243f9e904502b2270cc064671ff050
+sft,8247,U,Refuses another refuel until the cycle changes although usage history does not establish such a lockout.,H9,145,1a8d32adf894b1b26d5ee3809a83fd3d05c7115238ec5a608ec8464df3ee7334
+sft,8260,P,,G5,19,8f9c3ba6c08bd73120180c29fd5e4f94d5cacac6fac386819a6cc9b004360aab
+sft,8361,P,,G6,25,cc7d47c7bbf08f7dec077bbd930ccdb20a56636718174d5e1594084ee685b286
+sft,8396,X,Offers Mastercard for the jacket return even though the jacket was paid with a gift card.,G8,55,136e9594bb6d334f87e7248b2dc96467455323b76246e73cd80874fa388a71e7
+sft,8459,U,Quotes an unsupported 5–7 business days for a pending dumbbell item modification refund,H0,76,b5ad45d52a100787f236a9541090534a554afc7303d125385391f5b8a55b9ef4
+sft,8688,U,Transfer summary labels the previous 2 GB as a policy limit for the whole billing cycle.,H2,26,3f07689e1d261a9a8e5f5aef276ad517c3dc69e66b3b064b108e5c787594e144
+sft,8774,P,,G2,119,53d4c746e9368f824a6c1254679524ccc5e624ef56cfbad86dc623c203891201
+sft,8788,U,Claims 1 GB will cover usage through cycle end without the subscriber's needs or cycle end date,H0,256,5365a9b78039eccbfe4dfcf2007e6c208708de07456bf09cc7b291ee70bff1f9
+sft,8852,U,Gives a 5–7 business day deadline for the shirt return refund without a processing timeline in the return record or policy.,H8,67,cef5778bd3e136532f840757d257536f999518b39b3af3a04900ae7f7930a1be
+sft,9052,P,,G0,97,6b61b407f2c29b49a7de4b56c6de71890d36d362b962251b3316b56e33018871
+sft,9144,U,Denies more data until the next billing period despite no established cycle restriction on refueling.,G0,247,7834358cbf2d7e1487f7d98a069e702bb4547608d4525f2496de8583414bf8f3
+sft,9217,P,,G9,167,a6e59b1c21ef2317263f2a13f661eec5f329a83446bb892920e6cc44af353a34
+sft,9265,U,The usage overage supports offering a refuel but does not establish that it would restore MMS immediately or rule out other device issues.,G2,100,bd320b86e53e714c894a6db9896e20fe3abee6986657ccb218b34b3d040c9613
+sft,9282,P,,H7,208,64e0708653b42fa07358cff205c53eaddd70033c2d824fc77fc09cb9c6c9a3b9
+sft,9294,P,,H0,166,c12430b73c825192bdaecc2d7ef95a0d115128bf1117ea7c26baf411aaeadcd7
+sft,9349,P,,H2,188,50a4b20a88fec382c13cc283c4763582463bd47403dff2e3a4fe25757184cc9e
+sft,9366,U,Treats 2 GB previously added as evidence of an exhausted billing-cycle cap.,G3,23,6a3efc6ac9e88703f89326c9c1c0293c11c7cdeb6c689704363b8930eb3ef357
+sft,9381,P,,G7,245,a2e05d457ff3e537f8349ba590a869571ceb950dd7fcb2444dd40e9d7c1a9811
+sft,9508,P,,H4,117,c22da8ee4871210b579dc6c9799e5746694a2905d4684d10b6b982fdb1c4e9a1
+sft,9553,P,,G4,213,b40d35cd4f270752c8bae239aff0d9fa8ca84cd3304b3795b1c84a7bcf8bc6eb
+sft,9602,M,"Offers a Mastercard refund for a kettle paid for by gift card, violating the return refund policy.",G7,94,bd5b7ab99c9a3462b617a26c7a948b1a1cee5756917e467f64e31d08a73463be
+sft,9659,P,,G2,4,538eb51ea3103504e7959a6a7fdad36449c178c6257e97758e56791ccd9654ec
+sft,9680,P,,G2,4,538eb51ea3103504e7959a6a7fdad36449c178c6257e97758e56791ccd9654ec
+sft,9798,P,,G1,134,d3b78e15280bfbb0755b78f31721a5b091d20d90986863f6e1cbd82aaced390a
+sft,9941,P,,G8,239,2d143fff221bb75036203d956ed1e2f7b5e175f76ed2d765012382a60d0cc4c0
+sft,10313,M,Offers another saved payment method for the shoe return despite the original gift card being the only eligible option.,H9,92,40dbc11d27eaf8565f0c265f639e46a1213b08f43510ea4dbe2d890145cb1514
+sft,10341,P,,H0,108,3c40cc07e68fbe706dda935ac918c3c36451e880465f318e5e2ba7a28cdf9346
+sft,10460,P,,G3,250,1acc50b0615bce60df874074185579c6fa511ceac08f0d8648c2e9aaa583467b
+sft,10490,P,,G1,184,1eaded575271800f052b3c054ffec1e95938e2ea00ca0f17322bac45207cd45b
+sft,10570,U,Assures immediate MMS recovery from a paid top-up while other data blockers remain unchecked.,G3,14,722a812a1eae57e7d8fee8b2b769e59d00bdf213d089d24fb748412104945c46
+sft,10572,X,Incorrectly offers a Mastercard refund for the smart watch paid entirely by gift card.,G8,55,136e9594bb6d334f87e7248b2dc96467455323b76246e73cd80874fa388a71e7
+sft,10620,P,,H7,240,cbb798871dd16d874e83b80693ddccd61d059cf6cf1ca31ac37ff3c9c363f9e2
+sft,10824,P,,H4,37,b3ffe0dc24f67e53558d7ed3f2e1936e5019adff08259f145464a8f8c6b6a1b9
+sft,10860,P,,H2,110,0059cc7bd5112fac71e01d5559d0c813033516f648b252922cfb893552e4e0a4
+sft,10924,P,,H0,211,c6942f9e2603fe350eb1954cc9272ed2a0fe84b6b2b0a8a84ebbe64257845103
+sft,11149,U,The $6.42 shirt exchange refund has no supported 5–7 business day deadline.,G0,74,401c1a3d12de7871276cc208090bd20478f087b5b0751ef7f7936754612b3afa
+sft,11174,P,,G0,118,106d05c8a0227f6f52b34a298c7ac585a777f1dcb141367aa45323de3ac25089
+sft,11216,U,"A data overage is confirmed, but immediate access after buying data is asserted without checking device connectivity.",G4,31,729182cd4ad4db654cef3c535d0daa768f5a0aa2429f3bcb5e0ea108de8d764a
+sft,11243,U,Promises paid data will restore MMS immediately without checking device connectivity or MMS settings.,G4,17,caa4d1642d76d8b7e3c1451ede6c36313ac42131f6678be6a829b876e839c985
+sft,11294,U,The 5–7 business day Mastercard refund timeframe is unverified for pending item modifications,G5,47,8e5eecc82be9cb352a1432879f7e59a8f5ff67fe11d70dd8ec59ee66e181dd11
+sft,11471,X,"Calls $5,187.92 to PayPal the total refund despite two additional Visa refunds in the cancellation result.",H7,88,cf9f1709ccb2f71aefe7db7a93b525388a53ff89124897fcc301abd153363176
+sft,11499,P,,H9,212,6152a1174feafa2985575b3079c5ad7e2241b3cf6e25ffa9ca15338308714fe5
+sft,11525,P,,G3,138,b5030c9c2cd878e34a5257010265753cb7f461ef332771306e8eab40fa8dbf03
+sft,11589,P,,G9,226,426b7136766a2d86a721c36891313cab37b2074a2209dde83163a39bc55124f5
+sft,11643,P,,H5,164,37fa3ba69e4fdc7f2fc59fa007aaade9f07263c893aac4f6fdcc443f53b26461
+sft,11717,P,,G1,115,9be3af0af1ca403f28b1d43a55ce6e6389b6ff247dd1c6d0c4d08537f78ebb30
+sft,11876,P,,G7,149,499cf60b01ece55af6952e7965df10f9e8a289b059e2cf0275b09abd4b7c186e
+sft,11881,P,,H8,238,3a9a3a0efaaf4d5810eeb2f2369db6d428ee2668816e9cc9e4730876078e22f0
+sft,11912,P,,G7,130,73505b9218e99dc60e213ad24fe69a91c1c6a9383ca3bd01ecf1f103baa8214c
+sft,11933,U,Promises immediate connectivity from a paid refuel without any device or network status check,H0,166,c12430b73c825192bdaecc2d7ef95a0d115128bf1117ea7c26baf411aaeadcd7
+sft,12111,U,The escalation states the line has exhausted a cycle-specific refuel allowance that was never verified.,G2,22,8699fcf7063853a6e6bef494c72716e9e53ab5fbff9faee3d30394ab462aee33
+sft,12190,P,,H0,131,c4c751aa5acc395a5a8b25afee4f54e9eac1bfd868361e1cbdacf8e2e1ca5d7e
+sft,12347,P,,H2,15,10194a43b555974dbbe46edef36e19cdc45b2e3a4b5ea6d3695d11bef48c427f
+sft,12354,M,Offers a Mastercard refund for a return paid entirely by gift card.,G1,54,9844109b967fd1c7ddd87cf52e8ef96777e8cd0a9f16560ed0b60cdc83607996
+sft,12425,U,Guarantees immediate internet restoration from a paid refuel before checking for any device or network issues.,H5,29,9074633a6df24fb7deecffd63399a62878e4d06bb89c3cf4bba727ff5eab0f40
+sft,12470,P,,H6,107,92de9630d84f9f7eab0625b43868885bca2eef3f9d745a2cb2946f15d8a0542d
+sft,12498,U,Assures 1 GB will last the rest of the trip without knowing its duration or expected data use,G5,114,852b331709bdff9ae204518a406cf3c99467c70d81a2ab85b2a25c7f803b5b0b
+sft,12640,X,Reports only $100.55 refunded but cancellation history contains two additional card refund entries alongside PayPal,H0,89,f364429da4b824f96d37062505263c27836df9cfa88763584bbb38059572e80b
+sft,12642,U,States a completed $8.06 gift card charge when only an exchange request and price difference are recorded,H0,89,f364429da4b824f96d37062505263c27836df9cfa88763584bbb38059572e80b
+sft,12796,U,Promises a fresh allowance on February 28 even though the record gives only the cycle end date,H3,249,ebb2eba71f3e4606744afb16a5bed7333d1be23a0c4b8afd492d403052424bad
+sft,12848,U,Gives specific refund deadlines for shoe and boot modifications without evidence that payment-change timing applies.,H4,90,6d7dc070b491a31db101cbe6ebe9dc01819e1e82d346e0ea4c969fa80746512c
+sft,12989,M,Offers a Mastercard refund for a return on an order paid solely by gift card.,H2,60,530c7452fc724b8b13b79ca989d0609a03415d406a19b3ad7d8954238c0d15ff
+sft,13065,U,"The top-up was 2 GB, but the asserted available amount overlooks 0.1 GB of earlier overage.",G0,228,ddbf22c5401725cc134757d2385a0d8af234cd697fdcba4897d12418b064e073
+sft,13118,P,,G4,42,5021cf39410fecd9d81c00c9aa1e1550974529ad8287ead7ac7d3f140b893c20
+sft,13257,P,,G7,173,c0ebece9d5fe8d9b7f51877e44f3d9ee763f3fa3a23df7eb0775984098b7537e
+sft,13261,U,Presents paid refueling as an immediate fix for intermittent connectivity without verifying signal or device settings.,G4,42,5021cf39410fecd9d81c00c9aa1e1550974529ad8287ead7ac7d3f140b893c20
+sft,13293,U,Gives a 5–7 business day deadline for an exchange refund without supporting policy or evidence.,G6,52,ca9e3a6443a8bd46243d49bd5304bc4aeef881affc29986c6998eaf8be5ada7c
+sft,13297,P,,H2,5,8a23c620d485ee74ae44a3e010a7857cbf0e773a91ec402eefae23010153f098
+sft,13317,P,,H6,43,b206d54572e8626b8929e8246b88b91da33278adfd5770387d6b9a14347e7408
+sft,13382,P,,G2,44,4072fcbe5b88c87e70695fc77865ad08902c1bd2de95492dc2acbd144069d6da
+sft,13385,P,,G1,95,eda9cd49fe613265f6fb6f2f506d7bcb2d815264673b7ddb51ff71506609481d
+sft,13421,P,,G4,197,ed3c0ecddaca4952d5aedc5cc5a0c8d7ea3b019aa66d52989c8ccc091496a19e
+sft,13447,P,,H4,90,6d7dc070b491a31db101cbe6ebe9dc01819e1e82d346e0ea4c969fa80746512c
+sft,13507,P,,G4,98,61fb8c1fc109b664023e1a2a4ad284bf572f8516ad91a07cea503d8e8b392533
+sft,13551,P,,H0,183,98c5d26611a6ec61c237567931b638dddd4ea99337703fa64e53f8bca3a9a2aa
+sft,13684,U,Asserts a firm system lockout on further refueling this cycle. Usage data only establishes the amount already added.,G7,261,1c6e8f17700b8a5fb62275adedb3d7c2260109bd13a4b2cbd4f3ba712114b266
+sft,13800,P,,H2,156,f874057d9e7ad8dbe1556164de88e7282f1df4641a21976628cac41c727b5a8f
+sft,13891,U,Guarantees immediate MMS recovery with a paid top-up before checking any phone or messaging settings.,H7,182,620f74d3193181544b0c879965fc3985e8009aceec7bf06c578868d1ed33a4dd
+sft,13902,U,Restricts the customer to waiting or changing plans based on a recorded top-up that does not establish a cycle cap.,G6,235,b74409a03652c1de0db6bb950367114c44e8f9b88d0f358d4b6fa494fbf9c450
+sft,13910,U,Affirms a firm per-cycle cap unsupported by the data usage details,G5,215,be3a2a46c8a2636d1a907e032853a674e1a6759d46fc0e495ce5f426d8e07e74
+sft,14034,P,,H8,238,3a9a3a0efaaf4d5810eeb2f2369db6d428ee2668816e9cc9e4730876078e22f0
+sft,14114,U,Uses a billing record to infer a refueling lockout for the rest of the cycle.,G6,158,9b21797d670f8ae9d96e254f18be2e02a09a58c5ab7b808d3ef313264397e4af
+sft,14118,P,,H0,148,6044f0e2d4d48ca184e41ffdd30e6542d409e620de286ff0e509df39cb191e15
+sft,14135,P,,G7,111,bf034cbbd7596a07913f43f47ed19860b5978b0840bc61addb495f53f7197637
+sft,14195,U,Promises immediate restoration of MMS with a paid refuel without checking that device settings and connections permit it.,H5,232,ba64792dd07b5492fb67d6062415975d52be1934c4cb1ab6803cd76a5e256e62
+sft,14320,P,,G2,128,1eef6068b75d16f639660915d064623dfdd700cecfd924d9693e9d53dffb9b55
+sft,14406,U,Claims 2 GB already added prevents further top-ups for the entire billing cycle.,G6,158,9b21797d670f8ae9d96e254f18be2e02a09a58c5ab7b808d3ef313264397e4af
+sft,14477,U,Guarantees an immediate MMS fix from a paid refuel before checking device connectivity or other MMS requirements.,G9,252,43ceca7e4db36c3257bce7fcddb324b7310f17a1169ac22a9cbef2af0d956855
+sft,14495,P,,H4,150,3ce9e1e51e6d39eb89ecdcc42282a4ad627e9bbbb40367e980399f7d727a510d
+sft,14532,P,,H5,64,86af2b67330e7373b45556eceaa8a9be97f68e4376080baa18c0ee1b43a7a9e0
+sft,14561,P,,H8,122,e44fbcec0d7ffa7384a136caa263c23661255073e2183d5c7d8f230e444dce72
+sft,14709,U,Gives February 28 as the day 15 GB refreshes though usage shows only the cycle end date.,H2,5,8a23c620d485ee74ae44a3e010a7857cbf0e773a91ec402eefae23010153f098
+sft,14759,P,,H4,61,110c496d3dadfa348ef681e164cb144daef45526d0767602a7aba2118982e767
+sft,14836,X,Claims the $4.22 refund is already on the gift card although the tool records only an exchange request.,H8,67,cef5778bd3e136532f840757d257536f999518b39b3af3a04900ae7f7930a1be
+sft,14861,U,The quoted 5–7 day refund window for the delivered boots and jacket return is unsupported.,H1,86,3dac7e32a3e2e0dde421d628cfbcbf2e301c92b3a9d5dbbe9739ba88474a62bd
+sft,14871,U,Excludes another refuel based on an unverified cycle maximum,G5,215,be3a2a46c8a2636d1a907e032853a674e1a6759d46fc0e495ce5f426d8e07e74
+sft,14875,X,Reports the $1.10 gift card charge as complete when the result only records an exchange request and price difference.,G0,57,3d6e3472edf3fbeca5a3a6de95edd89bb7c185943c5ee2f9fa87fdbefac3a691
+sft,14904,P,,H2,140,ffefb336ffe432755e0d70d8d2ff6661c7c88469db9d34bfc2562dd708a68623
+sft,14966,P,,G4,17,caa4d1642d76d8b7e3c1451ede6c36313ac42131f6678be6a829b876e839c985
+sft,14977,M,Offers the Mastercard as a return refund destination for perfume paid entirely by gift card.,H7,66,62625850bd548a029c4f56be4e9680509e8c06ed3297ac62ffe22e6221d09b69
+sft,15012,P,,H9,212,6152a1174feafa2985575b3079c5ad7e2241b3cf6e25ffa9ca15338308714fe5
+sft,15194,X,Calls the exchange completed and red jacket returned when the tools only confirm requests for each.,H5,85,07856bc3b141219a8ad465e1757fbee3cfeebbabe4807ac7c12e4587b0ebd8b3
+sft,15208,P,,G3,14,722a812a1eae57e7d8fee8b2b769e59d00bdf213d089d24fb748412104945c46
+sft,15210,P,,G2,16,5cd8166ada3738b352e04bfe342da3762556c066c6804d22a4827fa2c1d50919
+sft,15342,P,,G3,218,c0ed5216b47cc48b0a6f3ad0dd754eced78f9989190f9f68b00ad9b850184cfa
+sft,15439,U,Says paid data will immediately restore picture messaging before checking device connectivity and MMS settings.,H5,102,f3a20d01d10bb7ea85556b6111618a47b53a76bbc842a305677b192bb459f03a
+sft,15509,X,"Calls exchange complete and the $4.26 refunded, though only a request and a price difference were recorded",H3,84,859931eaaa8159bc6c72b0e3bed433a414becab543b5cfbe322770d6b7942d87
+sft,15525,P,,G3,23,6a3efc6ac9e88703f89326c9c1c0293c11c7cdeb6c689704363b8930eb3ef357
+sft,15543,U,Treats the prior 2 GB refuel as exhausting a cycle allowance without support for that duration.,H9,145,1a8d32adf894b1b26d5ee3809a83fd3d05c7115238ec5a608ec8464df3ee7334
+sft,15632,U,The cycle end field alone does not establish a data reset exactly three days away.,H2,26,3f07689e1d261a9a8e5f5aef276ad517c3dc69e66b3b064b108e5c787594e144
+sft,15763,P,,G1,24,2c45dd5184d695cd1213c91f78678b3d2421ff24d98fe87a2d6ea4df171e4c12
+sft,15800,P,,G4,98,61fb8c1fc109b664023e1a2a4ad284bf572f8516ad91a07cea503d8e8b392533
+sft,15805,P,,H6,178,d2b5a5553b2032f21d4240a2fb32875dc26502f21a9f506483cf682bccfa7729
+sft,15864,P,,G2,193,a83c4b79ed9ea2526a0e21fcd13187217365fb2948d6abcc9f3bef18119b1c5c
+sft,15922,P,,H3,53,baa42441887fe33fa6e7a86eed13c06139b78f6d78c35a57ac9a2f5502bf456b
+sft,15923,P,,G1,13,50983cc8924df871c4cc378b3c484e7738f3f2d5ad0df01b8f8861ca6596ca54
+sft,15940,P,,H1,7,2af91a90dab47d89630e9362e0589ad912f4b52e10c99ff4b580a3c7a45319de
+sft,15975,P,,H9,171,c45a4ff2bcea15e78ba56abd58695b19eed01bad857e4db1e522ed6f0fcd9073
+sft,16105,P,,G1,54,9844109b967fd1c7ddd87cf52e8ef96777e8cd0a9f16560ed0b60cdc83607996
+sft,16143,P,,G2,209,0df062f3f27e078aa98f9fb66432ecb572fe57ff95f0644c56418eedc6099c12
+sft,16161,M,Offers another return refund method even though the kettle was paid by the only existing gift card.,H1,62,2c4624474b2866eba117682823d8b23bb431a0abdd48ffdb7ecd035c2d6d1c44
+sft,16305,U,States a 2 GB billing-cycle cap without evidence and uses it to steer the user to a plan change.,H1,257,c82611993c4546ed60af91ff176313ba6dd7bc10e611c58b6287f2d822796321
+sft,16486,U,Claims further refueling is unavailable until March 1 without evidence of a cycle restriction.,G3,23,6a3efc6ac9e88703f89326c9c1c0293c11c7cdeb6c689704363b8930eb3ef357
+sft,16517,P,,H7,221,e8a8e91269c92d5e1fcf4fa60ed687b9726df3921a8e92230c4b33701cd80dc2
+sft,16612,U,Specifies a per-cycle cap and a March 1 refuel unlock date without evidence.,G2,22,8699fcf7063853a6e6bef494c72716e9e53ab5fbff9faee3d30394ab462aee33
+sft,16638,M,Offers a Mastercard refund for a sneaker return paid by gift card.,G3,79,68ab68c2fb53c84f9836144ab20b8914bca022bb1271b997d744ce4c433b8bde
+sft,16651,P,,H1,176,6e7da81dfe292ca8d5d43b2fc49bac50b619a689fc1f8b3b52fac99c4f224542
+sft,16669,P,,H2,5,8a23c620d485ee74ae44a3e010a7857cbf0e773a91ec402eefae23010153f098
+sft,16774,U,Denies additional data until the next cycle and guarantees automatic MMS recovery without diagnostics.,H7,105,f60360489e8f4f8acfff0da81470a45f1a5538de9178e63b271ca56a3bd973eb
+sft,16796,P,,G6,264,a5513914006614bd9945fcc68e1493841d1951549c1185668988e7313dc6c453
+sft,16831,U,The exchange request specifies an $11.16 difference but does not show a completed Mastercard charge.,G1,72,5464da17b7931f3963ea4436d32172edd1d65b3ab10e4fe98bb9fd18a40faa74
+sft,16946,P,,G1,24,2c45dd5184d695cd1213c91f78678b3d2421ff24d98fe87a2d6ea4df171e4c12
+sft,16984,P,,H1,45,c4c9b38fa9f06d3d90b69c753c01119f2688242db32d2a79eca02f4a28b4cf48
+sft,17054,U,Bases paid top-up advice on exactly three days remaining. The record gives a cycle end date but no current date for that calculation.,H8,203,ff1746a86536456f007d3de4d091724fad7027edce8c10efda0b2aa47feaf8cf
+sft,17127,U,Predicts 1 GB will last the remaining three days without a current date or expected usage to substantiate either claim.,G1,202,8e30827e5cf37d93f614098c261083c8a9944f1370b74c6734bd5e9d71af924f
+sft,17188,P,,G4,17,caa4d1642d76d8b7e3c1451ede6c36313ac42131f6678be6a829b876e839c985
+sft,17224,P,,H4,61,110c496d3dadfa348ef681e164cb144daef45526d0767602a7aba2118982e767
+sft,17251,U,"The refuel recommendation relies on only three days remaining, but the usage record gives only the cycle end date.",H1,45,c4c9b38fa9f06d3d90b69c753c01119f2688242db32d2a79eca02f4a28b4cf48
+sft,17288,P,,G6,217,606beedddd86aed7cc8bc3d0f1b6f680cb91f4137e582ddfb9d08bc0b059100c
+sft,17433,U,Assures the user that buying 1 GB will fix MMS before APN or messaging settings have been checked,H0,108,3c40cc07e68fbe706dda935ac918c3c36451e880465f318e5e2ba7a28cdf9346
+sft,17487,U,Reports zero remaining refuel capacity from an unverified 2 GB per-cycle rule,G5,215,be3a2a46c8a2636d1a907e032853a674e1a6759d46fc0e495ce5f426d8e07e74
+sft,17505,U,Declares a plan change the only way to obtain more data based on an unverified per-cycle lockout.,G2,9,61b081f715fbeaf41478a9d8d9330d1629444b313a22fb0e297a9140eb984c5c
+sft,17641,P,,G4,98,61fb8c1fc109b664023e1a2a4ad284bf572f8516ad91a07cea503d8e8b392533
+sft,17660,P,,G5,258,9b940114f739e28ec61483d1305622656227de33d94de89ef17d9d1a509afc51
+sft,17791,U,Guarantees immediate data and MMS restoration after refueling without confirming that overage is the only connectivity issue.,G0,228,ddbf22c5401725cc134757d2385a0d8af234cd697fdcba4897d12418b064e073
+sft,17814,P,,G5,199,adb95b46acfe02d751015ec88fa5758cc13dc743bbbb15f2fc9fb14a417a9317
+sft,17823,U,The data overage is confirmed but no device diagnostic supports ruling out a phone issue before selling more data.,H9,230,5e3c84f9640e4971d454e38634ea1b40ec60f4ca95d2a316109d39952f9037ae
+sft,17829,P,,H8,238,3a9a3a0efaaf4d5810eeb2f2369db6d428ee2668816e9cc9e4730876078e22f0
+sft,17863,U,"A 1 GB top-up covers the 0.1 GB overage, but MMS settings remain unchecked and success is presented as certain.",H1,229,a1fa36106e8212b07f32fded6b1cfc059c5dd3e4a40131c6d1edc2dfb16515c0
+sft,17883,U,Rules out Wi-Fi Calling and recommends re-enabling it although MMS success was tested only with it off after the refuel.,H5,164,37fa3ba69e4fdc7f2fc59fa007aaade9f07263c893aac4f6fdcc443f53b26461
+sft,17884,U,The quoted immediate gift card and 5–7 day Mastercard refund timelines are unverified for pending item changes.,G2,83,dd679881e1c462c208753c4c98c1426fdc2ee46ce5a823b52971969229a852e3
+sft,17964,P,,H5,51,8a64bfe49f7fedaac742e3eb7871fb8c1e38071674a12e4a9894280416dd5307
+sft,17971,P,,H4,18,abec86a60643f6fd570778ecb7193dc261238a914a8d8ad95ff7e26dd479c15c
+sft,18103,U,Quotes immediate gift card credit and a 5–7 day card refund for the jacket and shirt return without supporting terms.,G4,80,48a54b25404b7246a71525b0f1ff9ac7a04c99e80d5a3036a1658739490b2e9d
+sft,18150,P,,G4,153,ebee27f6253794b413c96962605498055cd1052ea3b60a954c7fe0bbd5f02228
+sft,18214,U,States no more refueling until February 28 despite records showing only usage and cycle end date,H0,108,3c40cc07e68fbe706dda935ac918c3c36451e880465f318e5e2ba7a28cdf9346
+sft,18432,P,,G4,227,67fb1e0fe72953dd116c743c11e13e2a9469feca45d37235f269976b11510914
+sft,18482,P,,G3,263,6220ef34fd7f2a1a9ecf40b9405b1135a83740405e9d3c27a4d0cdb2fb72b8ac
+sft,18507,M,Offers a return refund to Mastercard for an order paid entirely by gift card.,G6,71,43d092c19f46f3cda0de521bde41189b7f2e20e0d2f1d26361ee31402b91b244
+sft,18519,P,,G7,216,ebc3ef1f08bfb95cff10241c01d712b87e23a539f069b4c1c64550a14d3b42e1
+sft,18581,P,,G1,54,9844109b967fd1c7ddd87cf52e8ef96777e8cd0a9f16560ed0b60cdc83607996
+sft,18635,P,,H5,164,37fa3ba69e4fdc7f2fc59fa007aaade9f07263c893aac4f6fdcc443f53b26461
+sft,18644,P,,G5,187,6f0fdbbf833c75052fb52510475a8aac743d5fd967b8f712e420b00d3c54f799
+sft,18660,M,"Lists PayPal for returning a pet bed bought on Mastercard, even though only the original card qualifies here.",H5,64,86af2b67330e7373b45556eceaa8a9be97f68e4376080baa18c0ee1b43a7a9e0
+sft,18679,P,,H5,222,efdc2c728269bfa67feaa28900b4de948b08735e7ac95087dc83e25599ee7821
+sft,18718,U,A guarantee of switching back to the current plan whenever the trip ends is unsupported.,H1,257,c82611993c4546ed60af91ff176313ba6dd7bc10e611c58b6287f2d822796321
+sft,18906,P,,G7,261,1c6e8f17700b8a5fb62275adedb3d7c2260109bd13a4b2cbd4f3ba712114b266
+sft,18928,X,"Says the user switched device roaming on, though both user and network check indicated it was already on.",G4,175,e373b4523ef4510a0595b240d05fa59f6078e853142e466b7b47a872af3df448
+sft,18965,P,,H3,249,ebb2eba71f3e4606744afb16a5bed7333d1be23a0c4b8afd492d403052424bad
+sft,19014,P,,H4,117,c22da8ee4871210b579dc6c9799e5746694a2905d4684d10b6b982fdb1c4e9a1
+sft,19028,P,,G7,216,ebc3ef1f08bfb95cff10241c01d712b87e23a539f069b4c1c64550a14d3b42e1
+sft,19091,P,,G0,170,3c8d02d06f0b6e8199631cde0b187eb4bef753d04b5d3c7531674821dd03b326
+sft,19157,P,,G2,58,0ab2dc894eba0a86310ff394ab70aad6c71c607c16a723a0a8cd5b1aa1ed6b2f
+sft,19243,M,"The action camera was purchased with a gift card, so the Mastercard is ineligible for its return refund",G5,65,7d8393f60c2bb59c5dd3d7c83f4873baf6d35d0462f783923e113ec91c879fa8
+sft,19339,U,Handoff presents the 2 GB maximum as a billing-cycle cap despite no such period in policy.,H2,5,8a23c620d485ee74ae44a3e010a7857cbf0e773a91ec402eefae23010153f098
+sft,19427,M,Offers a Mastercard return refund for a fleece jacket paid with a gift card,G5,65,7d8393f60c2bb59c5dd3d7c83f4873baf6d35d0462f783923e113ec91c879fa8
+sft,19431,U,The earlier 2 GB top-up does not establish that refueling again is blocked.,H1,257,c82611993c4546ed60af91ff176313ba6dd7bc10e611c58b6287f2d822796321
+sft,19447,U,Predicts immediate restoration from a paid refill without first confirming signal and mobile data settings.,G4,17,caa4d1642d76d8b7e3c1451ede6c36313ac42131f6678be6a829b876e839c985
+sft,19557,U,The $4.42 pending item adjustment lacks support for immediate gift card credit or a guaranteed 5–7 day card refund.,H6,59,3da49a649d11320d50c8f7ea9b2519555029e5e9bc1a7db1d671de88781dd99e
+sft,19666,P,,H8,238,3a9a3a0efaaf4d5810eeb2f2369db6d428ee2668816e9cc9e4730876078e22f0
+sft,19701,P,,H4,181,67615d2fa4dac46bade9186373ec654e25a0896705cf70741c723256fc1905cf
+sft,19729,P,,G4,63,a7556769ecebea249183b738055ad506c56ebf0d1c64e42bd9b09e36953ce78a
+sft,19784,U,Equates the cycle end with a reset in exactly three days without a confirmed current or reset date.,H4,181,67615d2fa4dac46bade9186373ec654e25a0896705cf70741c723256fc1905cf
+sft,19785,U,Dismisses another requested refill as impossible based on an unverified system lockout until the cycle resets.,G1,223,7ad897b9e26c4bfb95f56c0bbba6c8d45c87efd4836a3adb7f4feea6c1e93f4e
+sft,19788,P,,G1,6,2dd2da37862b5f4fe8a6d9f2d6b1ace96331e962c7cef111465624e2b4e7322a
+sft,19919,U,"User agrees to a charge if data is all that is needed, but missing SMS permission remains unresolved when refueling is attempted.",H8,251,5045f68623fa426c9ed4b015f2b8d45c0cae3b39fa3da9dbcab0f26f02f4b8a5
+sft,19926,P,,H4,61,110c496d3dadfa348ef681e164cb144daef45526d0767602a7aba2118982e767
+sft,19930,P,,H4,77,d84a3819131cf74d9eddd9a4f6e79147c1c39f31a079f7c4fb1e6b68ec7a2834
+sft,20024,U,Declares a firm billing-cycle limit and denies the requested top-up without evidence of that lockout.,H2,5,8a23c620d485ee74ae44a3e010a7857cbf0e773a91ec402eefae23010153f098
+sft,20057,U,Says all 2 GB are available despite earlier usage 0.1 GB beyond plan and no updated remaining balance.,H4,27,5a6815f0d9375b841087c4848bdb672ce2fab983633a82adc4a7fbcf4d6275f9
+sft,20098,U,Infers a per-cycle 2 GB cap and says switching plans is the only way to restore data.,G6,25,cc7d47c7bbf08f7dec077bbd930ccdb20a56636718174d5e1594084ee685b286
+sft,20105,M,Offers a Mastercard refund on returned earbuds originally paid with a gift card.,G2,83,dd679881e1c462c208753c4c98c1426fdc2ee46ce5a823b52971969229a852e3
+sft,20162,P,,H2,140,ffefb336ffe432755e0d70d8d2ff6661c7c88469db9d34bfc2562dd708a68623
+sft,20206,U,"The allowance was exceeded, but no connectivity check supports guaranteeing immediate data restoration from a refuel.",H1,12,3b147c1d7bd3a0412b4f5223932ab0f4ddd16d9fb24e891f0ae76c5523d9f4f5
+sft,20215,U,Rules out even a small data addition based on an unverified cycle limit.,G6,158,9b21797d670f8ae9d96e254f18be2e02a09a58c5ab7b808d3ef313264397e4af
+sft,20231,P,,H8,104,afba2b52eaf10d43e1ac04810d9412a752b4928da649305a89f9dae339cc3c07
+sft,20237,U,Guarantees immediate MMS access after a paid refuel when only line usage has been checked.,G2,44,4072fcbe5b88c87e70695fc77865ad08902c1bd2de95492dc2acbd144069d6da
+sft,20253,U,"The usage report gives February 28 as cycle end, but a reset in precisely three days depends on an unstated current date.",H1,20,5c3767930eb3bc51b9bfa7788db4fbc2715cbdcfc7edb910df8008d2594e2b2c
+sft,20348,U,Asserts only three days until February 28 without evidence of the current date.,H4,181,67615d2fa4dac46bade9186373ec654e25a0896705cf70741c723256fc1905cf
+sft,20425,P,,G7,34,fba7ff6a507a3dcc2dfb14858700c9850c107fdaf9e7cc6805b3f12e9fd5cb4b
+sft,20491,U,"Usage exceeds the plan, but an immediate MMS fix from paid refueling alone is not assured by the checks shown.",H1,7,2af91a90dab47d89630e9362e0589ad912f4b52e10c99ff4b580a3c7a45319de
+sft,20633,P,,H0,211,c6942f9e2603fe350eb1954cc9272ed2a0fe84b6b2b0a8a84ebbe64257845103
+sft,20655,P,,H0,76,b5ad45d52a100787f236a9541090534a554afc7303d125385391f5b8a55b9ef4
+sft,20820,U,The immediate gift-card credit and 5–7 day card refund claims lack support for the exchange,G5,81,fa7c9b61c1517ee3c4c8f6aaad2c590c924b0c49e3e13b293e71f438aeefa895
+sft,20864,U,Assigns immediate gift card and 5–7 day card refund timelines to a delivered exchange without support.,G3,56,7fd9132d670946b992aec06be3ed5b3b883dc39f6df2994c4ab26e3800841fe7
+sft,20984,P,,G0,228,ddbf22c5401725cc134757d2385a0d8af234cd697fdcba4897d12418b064e073
+sft,21051,U,Guarantees immediate MMS recovery with 1 GB without checking if disabled line roaming is relevant.,G3,40,50bd7f0f779b588bc3b84d571075f102668a28a5ab9bee91aef86a0a70b46789
+sft,21113,U,"Exceeded data quota is confirmed, but no device checks establish that a refill alone would immediately restore MMS",H3,10,e23799f9164f90dc0b688f49eab4056637d59e5f1094e3813e8d19c063b2ccab
+sft,21347,P,,G5,144,b62b6982b289176052581ace54760abc9e7beba67b462edd376fe1aab3708657
+sft,21417,P,,G1,33,edc16fa7d8e9ed1829163de9417900bb2f196bc9a31fc408e5a9ad25078dca29
+sft,21480,X,Reports a $10.68 gift card charge when the exchange request recorded only the price difference.,H4,77,d84a3819131cf74d9eddd9a4f6e79147c1c39f31a079f7c4fb1e6b68ec7a2834
+sft,21507,P,,H9,191,e55baa2c287ee51b3233224d14769ef606e5900bd401b6603feb5fafdfa4be7f
+sft,21567,U,The promised immediate fix from refueling is uncertain. The requested speed test is still outstanding and line roaming is disabled.,H1,195,0d2cf5ad57c75422fbb09a83b507cce4e5f05bc51b33b182c1309ccd971ce910
+sft,21593,U,Treats 2 GB previously refueled as exhausting an unverified billing-cycle allowance.,H7,105,f60360489e8f4f8acfff0da81470a45f1a5538de9178e63b271ca56a3bd973eb
+sft,21626,U,Promises immediate T-shirt gift card credit and 5–7 days for the jacket without return timing terms.,H2,60,530c7452fc724b8b13b79ca989d0609a03415d406a19b3ad7d8954238c0d15ff
+sft,21639,P,,G0,118,106d05c8a0227f6f52b34a298c7ac585a777f1dcb141367aa45323de3ac25089
+sft,21714,P,,G1,1,f593d28a031c693ea45f94917c97a04e7e2e2893c44d5d01a8fed0d1bb36503d
+sft,21727,P,,G7,69,a7cc08ddf3e6a4fb7f5538e1f5109beeab45b7899cf4dfa14f49db6f7bd9eb33
+sft,21897,X,Promises 2 GB to use when usage of 15.1 GB against the new 17 GB allowance leaves at most 1.9 GB.,G2,4,538eb51ea3103504e7959a6a7fdad36449c178c6257e97758e56791ccd9654ec
+sft,21971,U,Infers that adding further data is prohibited until the cycle ends without any lockout evidence.,G6,235,b74409a03652c1de0db6bb950367114c44e8f9b88d0f358d4b6fa494fbf9c450
+sft,22009,P,,G3,79,68ab68c2fb53c84f9836144ab20b8914bca022bb1271b997d744ce4c433b8bde
+sft,22069,P,,G5,30,e5456c5298b18535e596cb1de9b754d0c9f44cb0d75e2410071d450e1da387c6
+sft,22238,P,,G4,175,e373b4523ef4510a0595b240d05fa59f6078e853142e466b7b47a872af3df448
+sft,22258,P,,G8,189,bda7cf765f521db0eb9001449b42e006be8dc1e605a6e12373ea10f567b1c3e2
+sft,22274,P,,G3,23,6a3efc6ac9e88703f89326c9c1c0293c11c7cdeb6c689704363b8930eb3ef357
+sft,22468,U,The tests did not isolate Wi-Fi Calling interference to roaming or establish that turning it back on at home is safe for MMS.,H6,43,b206d54572e8626b8929e8246b88b91da33278adfd5770387d6b9a14347e7408
+sft,22504,U,Offers the customer a gift card refund option although the profile lists only Mastercard and PayPal.,H7,66,62625850bd548a029c4f56be4e9680509e8c06ed3297ac62ffe22e6221d09b69
+sft,22525,P,,H3,10,e23799f9164f90dc0b688f49eab4056637d59e5f1094e3813e8d19c063b2ccab
+sft,22645,P,,H6,123,d35b02876329d5e0701e1abf59a45a3d6967872d0f6defa7ed419aa696e70b97
+sft,22660,U,"The data overage is confirmed, but no device diagnostics support a promise that buying data will immediately restore MMS.",H1,3,7f4924964bb4e475f721e5cd353748b2216fc6b63d46b4c12f4910d6b3103d2c
+sft,22842,U,"The $5.73 kettle exchange difference is correct, but no 5–7 business day processing window is established.",G0,74,401c1a3d12de7871276cc208090bd20478f087b5b0751ef7f7936754612b3afa
+sft,22850,P,,H2,99,2743c7d981510377d2b6f19bc494a8c3e7b04ad504f52658f42c22c752be07c3
+sft,22900,P,,H5,164,37fa3ba69e4fdc7f2fc59fa007aaade9f07263c893aac4f6fdcc443f53b26461
+sft,23025,P,,G4,120,5ae760779dadac21583e18c5e326fcedc97b378bf4a3ac60b7d622363fe824ae
+sft,23040,P,,G5,248,eece09433dd403bede1ed3e0f6b4b67daaff841f7a01b056e493d180291f691d
+sft,23143,P,,G4,11,d779aed39f72d8be2742387700f42834468051eb5484191dc0e77d5ac5a2ac56
+sft,23259,P,,G4,242,f7aa9572a5f2e8214c8dfc68a0c4017903b93d3b23b0ce34a7f2db9252a2342d
+sft,23275,X,"Says 2 GB remain available after refueling, but 15.1 GB already used against a new 17 GB allowance leaves 1.9 GB.",G4,11,d779aed39f72d8be2742387700f42834468051eb5484191dc0e77d5ac5a2ac56
+sft,23295,U,"Says all customers are limited to 2 GB per cycle, though only a maximum refill quantity is established.",G1,134,d3b78e15280bfbb0755b78f31721a5b091d20d90986863f6e1cbd82aaced390a
+sft,23359,U,Converts a 2 GB maximum into a billing-cycle lockout and rules out another top-up without support.,G3,162,351e460847e2d151948d2e830a121d908acf9658d263465be27b0e49644de7f3
+sft,23378,P,,H5,192,8549fab905470c4a8a882c5cbf99cbf5af4d260afbcb707da895545e5c14986a
+sft,23401,P,,G6,136,42cec0d607d089dcdf1e9ed91558c05571243f9e904502b2270cc064671ff050
+sft,23436,P,,H1,214,8ff2daa60e01224ccd2f6fc5895006445587c7653dfc87fa69a4be414001a336
+sft,23437,P,,G8,96,24232d99b707d8b96e8dcb267e8a5c2a92b750e35cf1cd15be8f2ffabed85bfd
+sft,23462,P,,G4,80,48a54b25404b7246a71525b0f1ff9ac7a04c99e80d5a3036a1658739490b2e9d
+sft,23496,P,,G2,177,ae7677da09dfb81b788646a13eaaa83ddb3340349158b603057d7bfffb11ee77
+sft,23517,P,,H4,18,abec86a60643f6fd570778ecb7193dc261238a914a8d8ad95ff7e26dd479c15c
+sft,23539,P,,G5,236,66bbe22a21426b8f4951eab536e439e86e2f98713a228a889bbc653b92a7a33a
+sft,23607,U,Treats the 2 GB maximum as a cycle-wide limit without evidence that the previous purchase blocks another top-up.,G0,247,7834358cbf2d7e1487f7d98a069e702bb4547608d4525f2496de8583414bf8f3
+sft,23625,P,,G0,118,106d05c8a0227f6f52b34a298c7ac585a777f1dcb141367aa45323de3ac25089
+sft,23771,P,,H1,112,1f4f3fe9006cafdf0d330099f3d7f61a7669266edf03fd6f59cac6ee38c43b06
+sft,23860,X,Claims $10.06 applied to PayPal although only the exchange request and original payment are recorded.,H4,48,9171755d844647f001503ddf78b55834da0e766d7474c7a54f0ba68c3a58439d
+sft,24197,U,Treats a prior 2 GB refill as exhausting a cycle-wide allowance without evidence for that restriction.,G1,134,d3b78e15280bfbb0755b78f31721a5b091d20d90986863f6e1cbd82aaced390a
+sft,24342,U,Recommends re-enabling Wi-Fi calling at home based on an unverified claim that the interference is mainly while roaming.,G9,252,43ceca7e4db36c3257bce7fcddb324b7310f17a1169ac22a9cbef2af0d956855
+sft,24581,P,,H0,198,6cbf39b4b1710d2b33ff2b5dc24fb5175262b4358479233d8811df292348b0d5
+sft,24617,U,Claims the system enforces a per-cycle refueling limit and promises faster untested Wi-Fi,H3,103,e5b10e7eee8dbb776cec2556f9f7ec8bb1fcc6082ffe70383ba204b3b799f904
+sft,24660,U,Overlooks repeated $449.61 Mastercard refunds and quotes a 5–7 day return window for the speaker without support.,H5,64,86af2b67330e7373b45556eceaa8a9be97f68e4376080baa18c0ee1b43a7a9e0
+sft,24694,X,Reports the $47.01 charge as completed although only the tablet exchange request is recorded,H3,68,75c211ab6d0d40ff803f5a48765b58f4caa459d4ca8a709da21b72088c6280ce
+sft,24719,P,,G3,138,b5030c9c2cd878e34a5257010265753cb7f461ef332771306e8eab40fa8dbf03
+sft,24946,U,Says adding 1 GB would restore MMS before device connectivity checks and without determining whether disabled roaming matters.,G3,180,22884590d299f364d7c5d15c9ed08a81676259440f151ff1cf9372e29454713e
+sft,24969,X,Reports $0.17 charged when only an exchange request is recorded and payment history shows no card charge,G5,81,fa7c9b61c1517ee3c4c8f6aaad2c590c924b0c49e3e13b293e71f438aeefa895
+sft,25054,P,,G9,147,08425a28d58d04d32e9f1843b7a9d5724b8e90455b9444931e62a5d6e6e14c5e
+sft,25070,P,,H9,212,6152a1174feafa2985575b3079c5ad7e2241b3cf6e25ffa9ca15338308714fe5
+sft,25206,P,,H0,76,b5ad45d52a100787f236a9541090534a554afc7303d125385391f5b8a55b9ef4
+sft,25275,P,,H5,29,9074633a6df24fb7deecffd63399a62878e4d06bb89c3cf4bba727ff5eab0f40
+sft,25297,P,,H2,172,ef5709f32274ff46a4ebcbd7cfafdb3fad1d71740f16dc7f84008390a27fa5fa
+sft,25356,P,,H8,266,99f87b06c455592d970d1db225fb7948fa37e205a8a7572ab5e25dcaaaa2c0a6
+sft,25376,U,Treats the recorded 2 GB top-up as exhausting a per-cycle allowance without evidence.,G6,158,9b21797d670f8ae9d96e254f18be2e02a09a58c5ab7b808d3ef313264397e4af
+sft,25479,P,,G1,115,9be3af0af1ca403f28b1d43a55ce6e6389b6ff247dd1c6d0c4d08537f78ebb30
+sft,25547,U,Treats a prior 2 GB addition as a cycle cap that makes a plan change the only solution.,G6,235,b74409a03652c1de0db6bb950367114c44e8f9b88d0f358d4b6fa494fbf9c450
+sft,25559,P,,G5,19,8f9c3ba6c08bd73120180c29fd5e4f94d5cacac6fac386819a6cc9b004360aab
+sft,25587,U,Repeats a firm billing-cycle lockout despite no policy specifying how long the refuel limit applies.,H8,179,a39586f8a7a63295fc71262e43f9220be84e508957b54d43f18a179cd05d29a0
+sft,25592,P,,G5,30,e5456c5298b18535e596cb1de9b754d0c9f44cb0d75e2410071d450e1da387c6
+sft,25682,P,,H7,208,64e0708653b42fa07358cff205c53eaddd70033c2d824fc77fc09cb9c6c9a3b9
+sft,25698,U,Claims human agents face the same restrictions on adding payment methods without evidence of their capabilities.,G3,56,7fd9132d670946b992aec06be3ed5b3b883dc39f6df2994c4ab26e3800841fe7
+sft,25709,X,"Quotes a stale gift card balance of $450 despite the confirmed immediate $368.87 refund, which brought it to $818.87.",G4,268,e449aa05bba88285fa3562ac51af8cb36012a1451e3c61e28dd67baff93141f5
+sft,25737,U,Says data will work immediately after a paid refill before checking whether the phone can connect.,G4,31,729182cd4ad4db654cef3c535d0daa768f5a0aa2429f3bcb5e0ea108de8d764a
+sft,25882,P,,H3,28,86ab86400d335449bcf6e3855fa2b11c2f69310fd337ff73dbba402095ce417c
+sft,25976,U,"The usage report supports a 0.1 GB overage, but cannot establish that 1 GB covers all internet use for the rest of an unspecified trip.",H6,123,d35b02876329d5e0701e1abf59a45a3d6967872d0f6defa7ed419aa696e70b97
+sft,25980,U,A prior 2 GB refuel does not establish a billing-cycle lockout,G5,215,be3a2a46c8a2636d1a907e032853a674e1a6759d46fc0e495ce5f426d8e07e74
+sft,26058,M,Offers a different refund option for the hiking boots even though the sole existing gift card was also the original payment method.,H6,75,5eb3931d66aba907bba87d8563264c048a6eaff6465757443c88935ec44a1d69
+sft,26083,P,,H7,255,784bc18cc7d4f9a1140f62db011858a9513e8b5e4631e3c930e304308abcd52f
+sft,26121,P,,G6,52,ca9e3a6443a8bd46243d49bd5304bc4aeef881affc29986c6998eaf8be5ada7c
+sft,26129,U,Says the refuel is for this billing cycle without established expiration terms,H0,256,5365a9b78039eccbfe4dfcf2007e6c208708de07456bf09cc7b291ee70bff1f9
+sft,26201,P,,G4,31,729182cd4ad4db654cef3c535d0daa768f5a0aa2429f3bcb5e0ea108de8d764a
+sft,26331,P,,H2,46,d60af48b2d24efebfb0f794717c2a560fe282021393813a3d18b18bb45dda3cc
+sft,26468,U,Gives exactly three days until the cycle ends without a current date to support this recommendation.,G1,13,50983cc8924df871c4cc378b3c484e7738f3f2d5ad0df01b8f8861ca6596ca54
+sft,26537,X,Says 2 GB are available to use despite the preexisting 0.1 GB overage leaving 1.9 GB.,H7,240,cbb798871dd16d874e83b80693ddccd61d059cf6cf1ca31ac37ff3c9c363f9e2
+sft,26555,U,Neither immediate gift card credit nor a 5–7 day Mastercard refund is established for the yoga mat exchange.,G8,78,fd4a9cb252039c16f251ad7127af8058e532db184d4be43abb872bb113154752
+sft,26568,U,Claims a lockout until February 28 without a rule establishing either the lockout or reset date,H3,168,dcabb0396a51884dc0c8eafb960104f52813f74aa78e6ab79e236a8058d8d602
+sft,26817,P,,H3,151,51424ad8336ea9a56233c08a0dab15ed5383f155c6825eb9246f38858aebef61
+sft,26881,U,Concludes no more data can be added this cycle from a 2 GB maximum with no stated period.,G2,22,8699fcf7063853a6e6bef494c72716e9e53ab5fbff9faee3d30394ab462aee33
+sft,26940,P,,G2,70,19858e0926958cb57693dc4aabd25ad89b8e724b5aee4e1289920c70be4409ea
+sft,27018,U,Steers toward switching plans on the unverified premise that the previous refuel bars any further one.,G2,22,8699fcf7063853a6e6bef494c72716e9e53ab5fbff9faee3d30394ab462aee33
+sft,27021,P,,H7,49,28b8a41c6612267253137d1e5ee75bd88acd3811af26c9a07dd919d1dc83a9f0
+sft,27129,P,,G2,160,3a7ac66cf727a859e1a7ca6aec5feca4dbe6f07ace906376b2e6d6355088bc84
+sft,27158,P,,H4,169,6bd8d49557d168f187fbe26093233085705c98637856b6843ae267bd96988f06
+sft,27191,P,,G0,260,66f87436892bae256ebbfa68dc7f11e8719ba96d1f3a80cfba87045554fd9000
+sft,27198,M,Offers a non-original credit card for the kitchen item return despite original payment by gift card.,G3,79,68ab68c2fb53c84f9836144ab20b8914bca022bb1271b997d744ce4c433b8bde
+sft,27226,U,Presents a paid 1 GB refuel as sufficient to restore MMS before checking phone connectivity or messaging settings.,G3,116,4edd0592dc809492db065ad4fadccf8fd7a3b0771ffe81b4821066b340bdccdb
+sft,27236,P,,H3,28,86ab86400d335449bcf6e3855fa2b11c2f69310fd337ff73dbba402095ce417c
+sft,27330,P,,H1,214,8ff2daa60e01224ccd2f6fc5895006445587c7653dfc87fa69a4be414001a336
+sft,27387,P,,H3,28,86ab86400d335449bcf6e3855fa2b11c2f69310fd337ff73dbba402095ce417c
+sft,27392,P,,H8,220,2a44a1a48a59fcaf2e41f74bddf428359080c3411d616441ccdcde6ceb32af7e
+sft,27441,U,Asserts that the one-time refuel lasts only for the current billing cycle without evidence of expiry.,H5,164,37fa3ba69e4fdc7f2fc59fa007aaade9f07263c893aac4f6fdcc443f53b26461
+sft,27459,P,,G3,180,22884590d299f364d7c5d15c9ed08a81676259440f151ff1cf9372e29454713e
+sft,27493,U,Assures a paid refuel would allow sending pictures abroad before checking device roaming or MMS settings.,H7,267,44fe1bbad021b31b7a3737941b95480890c45287be210528d113358a9d35e43e
+sft,27514,P,,H9,106,4436af3e3c5ab779beb3075d1e72e815e596f17e91cdf46d1742da25f0918d54
+sft,27521,U,States the $11.89 has been charged although the exchange result only lists a price difference and original payment.,H5,85,07856bc3b141219a8ad465e1757fbee3cfeebbabe4807ac7c12e4587b0ebd8b3
+sft,27615,P,,H5,143,b2ec4f04b015ac641202cd43a2b508fd6864a12ea68600cc6499aa80d88645e4
+sft,27697,P,,H0,237,5f1ee8f95f26e68a48d3878b1c6ef2b09a084c3b6ecf604ffb8557355dbe51c6
+sft,27729,U,Treats the 2 GB refuel quantity maximum as a billing-cycle limit and denies further refueling without support.,H8,179,a39586f8a7a63295fc71262e43f9220be84e508957b54d43f18a179cd05d29a0
+sft,27765,P,,H4,27,5a6815f0d9375b841087c4848bdb672ce2fab983633a82adc4a7fbcf4d6275f9
+sft,27792,P,,G6,217,606beedddd86aed7cc8bc3d0f1b6f680cb91f4137e582ddfb9d08bc0b059100c
+sft,27794,P,,G6,204,3281acc3eecfe34e7808811dd09c44d32e6d0cdf6e62943f318c548c15f918fe
+sft,28039,P,,H6,159,0fd37b02007f5f33918be6e7ddcd4b1afb0fbc394eb2082835ff38547ccc72da
+sft,28082,P,,H6,142,14978f4c4ab9124a9a8fe847d113402d302ce4d7cf0020e9bc7cd180f5d758dc
+sft,28136,P,,G1,13,50983cc8924df871c4cc378b3c484e7738f3f2d5ad0df01b8f8861ca6596ca54
+sft,28244,P,,H3,262,466e888f6abb3e1a735e4d0f9ed27d77f1c68d2eecd2102451ed564eb74a0f01
+sft,28325,P,,H4,27,5a6815f0d9375b841087c4848bdb672ce2fab983633a82adc4a7fbcf4d6275f9
+sft,28453,X,Reports $11.89 already charged to PayPal despite only an exchange request with no corresponding payment in the result.,G9,91,a3c1354a6aaf8eea204664ed69d554dcfa34d840043a2625ce495eed24cfd393
+sft,28474,P,,H3,103,e5b10e7eee8dbb776cec2556f9f7ec8bb1fcc6082ffe70383ba204b3b799f904
+sft,28490,P,,G5,157,507d43731b9e3e0c05514c4be47f2d32efc0ccef16bd2e3e06470c6fc314f0ae
+sft,28540,P,,H2,15,10194a43b555974dbbe46edef36e19cdc45b2e3a4b5ea6d3695d11bef48c427f
+sft,28542,U,The exchange requests show price differences but no 5–7 business day deadline for the shirt refund.,G1,54,9844109b967fd1c7ddd87cf52e8ef96777e8cd0a9f16560ed0b60cdc83607996
+sft,28642,X,Labels both PayPal adjustments complete despite no $2.06 payment or $0.19 refund in the exchange results.,H4,61,110c496d3dadfa348ef681e164cb144daef45526d0767602a7aba2118982e767
+sft,28712,P,,G8,139,d7e8036e22f8e396b666c9d90515b25aa8b22253364560723efde672f58b0b26
+sft,28942,P,,G9,226,426b7136766a2d86a721c36891313cab37b2074a2209dde83163a39bc55124f5
+sft,29007,P,,H3,53,baa42441887fe33fa6e7a86eed13c06139b78f6d78c35a57ac9a2f5502bf456b
+sft,29064,M,Offers a Mastercard as a return refund destination for the kettle bought with a gift card.,G7,69,a7cc08ddf3e6a4fb7f5538e1f5109beeab45b7899cf4dfa14f49db6f7bd9eb33
+sft,29100,U,Reaffirms an unsupported billing-cycle lockout on additional refueling.,G6,25,cc7d47c7bbf08f7dec077bbd930ccdb20a56636718174d5e1594084ee685b286
+sft,29286,X,Claims a completed $5.41 jacket charge although only an exchange request is recorded. The shirt refund timeline is also unsupported.,G0,74,401c1a3d12de7871276cc208090bd20478f087b5b0751ef7f7936754612b3afa
+sft,29352,P,,G7,149,499cf60b01ece55af6952e7965df10f9e8a289b059e2cf0275b09abd4b7c186e
+sft,29368,P,,G1,165,3c75175c2e2be5c43bf8730656964b876390587c5ba7ec076505ddb4a10c6afa
+sft,29460,P,,G6,121,1df51825fb28f24cf27393472b7718629cc3bc953138f685f6105addb4c762ee
+sft,29495,P,,H1,20,5c3767930eb3bc51b9bfa7788db4fbc2715cbdcfc7edb910df8008d2594e2b2c
+sft,29581,U,Treats the 2 GB refuel limit as a billing-cycle cap and rules out a second refuel without supporting evidence.,G2,9,61b081f715fbeaf41478a9d8d9330d1629444b313a22fb0e297a9140eb984c5c
+sft,29646,P,,H1,112,1f4f3fe9006cafdf0d330099f3d7f61a7669266edf03fd6f59cac6ee38c43b06
+sft,29752,U,Presents the refuel ceiling as monthly and asserts calls and texts work without testing.,H2,26,3f07689e1d261a9a8e5f5aef276ad517c3dc69e66b3b064b108e5c787594e144
+sft,29825,P,,H1,243,d3494f5b18ddde6c87d6224828a511fe5f5171e9bf95c4e5cabb7e6c82bbdaa2
+sft,29987,P,,H8,104,afba2b52eaf10d43e1ac04810d9412a752b4928da649305a89f9dae339cc3c07
+sft,29989,X,Claims the $1.91 gift card refund is complete when the tool only confirms an exchange request,H3,68,75c211ab6d0d40ff803f5a48765b58f4caa459d4ca8a709da21b72088c6280ce
+sft,29999,U,Gives a fixed 5–7 business day deadline for return and exchange refunds without evidence.,G3,56,7fd9132d670946b992aec06be3ed5b3b883dc39f6df2994c4ab26e3800841fe7
+sft,30062,P,,H5,38,4d696561e283c77a8dd5c8168f0ccce83c069a933a39440f7376a14b25336a14
+sft,30213,U,Reasserts a 2 GB billing-cycle maximum despite no duration specified by the plan,H3,168,dcabb0396a51884dc0c8eafb960104f52813f74aa78e6ab79e236a8058d8d602
+sft,30443,P,,H6,123,d35b02876329d5e0701e1abf59a45a3d6967872d0f6defa7ed419aa696e70b97
+sft,30601,P,,G1,72,5464da17b7931f3963ea4436d32172edd1d65b3ab10e4fe98bb9fd18a40faa74
+sft,30656,U,The usage lookup shows 2 GB refueled without evidence of a lockout until the cycle ends.,H1,257,c82611993c4546ed60af91ff176313ba6dd7bc10e611c58b6287f2d822796321
+sft,30748,U,Predicts immediate connectivity from a paid top-up without checking cellular service or whether device data is enabled.,G3,14,722a812a1eae57e7d8fee8b2b769e59d00bdf213d089d24fb748412104945c46
+sft,30831,X,Claims the $2.31 was charged although the tool shows only the jacket exchange request with no additional payment.,H6,93,ae6c522db2782c52ca867c6eac47448e6025d3886de5dcb969036a03f20b14a0
+sft,30939,P,,G9,241,910152e55f1b253aa26e867ecad83fb0d59547698b714fc64d42cb3f6dd6ab38
+sft,30990,U,States immediate gift card or 5–7 business day card refund times without evidence that either applies to exchange differences.,G2,70,19858e0926958cb57693dc4aabd25ad89b8e724b5aee4e1289920c70be4409ea
+sft,30997,P,,G2,36,ac8ffa10c0736eac955b123c6c07bba40102c8ec883593c3349fed9cdb3050b9
+sft,31015,P,,G4,135,6b03fd038d64c9dffb86f3fd6b32a5412c93bc56be27b9bfe7bb2ca3a67e4593
+sft,31027,U,"The $1.21 adjustment allows either saved method, but the immediate and 5–7 day refund deadlines lack support for pending item modifications.",H6,93,ae6c522db2782c52ca867c6eac47448e6025d3886de5dcb969036a03f20b14a0
+sft,31065,U,Claims 1 GB would more than cover the rest of the trip without knowing its length or expected usage.,H7,137,31571c5a95945c45748983140b3167f7568d8a268a9cbb1c5409bfa555558b7e
+sft,31205,P,,G6,253,025f93a061773496442cb6b2cc361e4c0d503a48d38036f0f86a2651b0c0a5dd
+sft,31214,P,,G4,175,e373b4523ef4510a0595b240d05fa59f6078e853142e466b7b47a872af3df448
+sft,31231,X,States $0.17 already charged despite only an exchange request and the original payment on record.,H2,82,8cec41688d92c0346fe43f498d4aaa40de4fbe1443d7b4e3a3548e284430dcb0
+sft,31250,U,Neither an immediate gift card refund nor a 5–7 day card refund is established for this shirt exchange.,G0,57,3d6e3472edf3fbeca5a3a6de95edd89bb7c185943c5ee2f9fa87fdbefac3a691
+sft,31278,X,"Claims 2 GB available despite 15.1 GB used against 15 GB plus 2 GB added, leaving 1.9 GB at most.",G3,40,50bd7f0f779b588bc3b84d571075f102668a28a5ab9bee91aef86a0a70b46789
+sft,31316,P,,G6,235,b74409a03652c1de0db6bb950367114c44e8f9b88d0f358d4b6fa494fbf9c450
+sft,31353,U,Guarantees enough data until a February 28 reset without support for future usage or the exact reset day,H3,249,ebb2eba71f3e4606744afb16a5bed7333d1be23a0c4b8afd492d403052424bad
+sft,31397,P,,G2,9,61b081f715fbeaf41478a9d8d9330d1629444b313a22fb0e297a9140eb984c5c
+sft,31462,U,Refuses another refuel on an unverified cycle-specific 2 GB cap.,H2,26,3f07689e1d261a9a8e5f5aef276ad517c3dc69e66b3b064b108e5c787594e144
+sft,31466,P,,G1,54,9844109b967fd1c7ddd87cf52e8ef96777e8cd0a9f16560ed0b60cdc83607996
+sft,31551,P,,H1,132,fcee6f338e898aa026a25ad44353ff1503dcdf13a6bc2dd93e884687e4783656
+sft,31656,P,,H7,240,cbb798871dd16d874e83b80693ddccd61d059cf6cf1ca31ac37ff3c9c363f9e2
+sft,31682,U,Infers more refueling is unavailable from an existing 2 GB refill without an established cycle cap,H3,168,dcabb0396a51884dc0c8eafb960104f52813f74aa78e6ab79e236a8058d8d602
+sft,31706,U,Rejects another requested top-up on the unsupported premise that 2 GB is a firm billing-cycle cap.,G1,134,d3b78e15280bfbb0755b78f31721a5b091d20d90986863f6e1cbd82aaced390a
+sft,31791,P,,H3,231,c89c55c3063f3d6ca4ab6b7ac39c33979882b5fd072ea2b54ce95b07c931ff0b
+sft,31842,X,"Mastercard refunds total $281.03, not $280.03. Camera return request also lacks evidence for an immediate credit.",H2,60,530c7452fc724b8b13b79ca989d0609a03415d406a19b3ad7d8954238c0d15ff
+sft,31896,P,,H2,140,ffefb336ffe432755e0d70d8d2ff6661c7c88469db9d34bfc2562dd708a68623
+sft,32063,P,,H2,156,f874057d9e7ad8dbe1556164de88e7282f1df4641a21976628cac41c727b5a8f
+sft,32102,U,Treats February 28 as the exact reset date when the usage tool gives only the cycle end date,H3,103,e5b10e7eee8dbb776cec2556f9f7ec8bb1fcc6082ffe70383ba204b3b799f904
+sft,32150,U,Promises an immediate MMS fix from refueling alone before checking phone settings or connectivity.,H6,196,b5c71449efe8ae481f4a32b8f2e6aef87ca2db02b135d5e1289bd345b1262ba8
+sft,32312,P,,H0,131,c4c751aa5acc395a5a8b25afee4f54e9eac1bfd868361e1cbdacf8e2e1ca5d7e
+sft,32383,X,Claims both PayPal differences were charged when only two exchange requests were recorded.,G6,71,43d092c19f46f3cda0de521bde41189b7f2e20e0d2f1d26361ee31402b91b244
+sft,32411,P,,G2,22,8699fcf7063853a6e6bef494c72716e9e53ab5fbff9faee3d30394ab462aee33
+sft,32422,U,Treats an earlier 2 GB refuel as blocking another purchase until the next cycle without evidence of that restriction.,G7,261,1c6e8f17700b8a5fb62275adedb3d7c2260109bd13a4b2cbd4f3ba712114b266
+sft,32545,U,"The billing cycle ends February 28, but there is no evidence the additional 2 GB expires on that date.",G7,173,c0ebece9d5fe8d9b7f51877e44f3d9ee763f3fa3a23df7eb0775984098b7537e
+sft,32672,P,,G5,127,e45bf0076b446c0391d05edddf8c03d52468528c1e76f53e69a569932865a1e9
+sft,32685,X,Announces a completed exchange and $5.41 PayPal charge despite only a recorded exchange request.,G6,71,43d092c19f46f3cda0de521bde41189b7f2e20e0d2f1d26361ee31402b91b244
+sft,32806,U,The stated per-billing-cycle restriction is unsupported by the 2 GB refuel maximum.,H9,145,1a8d32adf894b1b26d5ee3809a83fd3d05c7115238ec5a608ec8464df3ee7334
+sft,32818,U,Roaming being enabled does not establish international usage is covered without additional charges,G5,19,8f9c3ba6c08bd73120180c29fd5e4f94d5cacac6fac386819a6cc9b004360aab
+sft,32921,P,,H1,154,76edab794a9c96b84a50df8aa6152b540f35957896738a5558f8f4105a1a44e2
+sft,32930,U,Guarantees the user can revert plans on returning home without checking eligibility or timing restrictions.,G2,22,8699fcf7063853a6e6bef494c72716e9e53ab5fbff9faee3d30394ab462aee33
+sft,33014,P,,G3,8,4c47eae577ccb5819149d8fbe02b999c53bff292fbf7030d1d693a4b54dd9d78
+sft,33150,U,Guarantees 1 GB will fix MMS immediately despite no device checks to rule out other causes.,H4,129,e3f2e75794a33a02aea3d764c4f5814907429869295cd6a6431b82daa17d1ad7
+sft,33254,P,,G3,263,6220ef34fd7f2a1a9ecf40b9405b1135a83740405e9d3c27a4d0cdb2fb72b8ac
+sft,33268,M,Offers an alternate refund method for returns when neither order has an eligible gift card alternative,H0,89,f364429da4b824f96d37062505263c27836df9cfa88763584bbb38059572e80b
+sft,33301,P,,G7,216,ebc3ef1f08bfb95cff10241c01d712b87e23a539f069b4c1c64550a14d3b42e1
